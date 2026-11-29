@@ -43,8 +43,8 @@ const HIGH_RISK_SPECIALIZED = new Set([
   'zk-steward.md',
 ]);
 
-function usage() {
-  console.log(
+function usage(stream = console.log) {
+  stream(
     [
       'Usage: node scripts/check-adapted-quality.js [options]',
       '',
@@ -143,7 +143,7 @@ function main() {
     options = parseArgs(process.argv.slice(2));
   } catch (error) {
     console.error(error.message);
-    usage();
+    usage(console.error);
     process.exit(1);
   }
 

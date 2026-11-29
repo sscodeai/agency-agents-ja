@@ -134,6 +134,10 @@ if ! node scripts/test-maintenance-scripts.js; then
   errors=$((errors + 1))
 fi
 
+if ! bash scripts/test-maintenance-cli.sh; then
+  errors=$((errors + 1))
+fi
+
 if ! node scripts/validate-workflows.js; then
   errors=$((errors + 1))
 fi

@@ -78,6 +78,7 @@
     "check:upstream-parity": "node scripts/check-upstream-parity.js",
     "test": "npm run test:maintenance",
     "test:maintenance": "node scripts/test-maintenance-scripts.js",
+  "test:maintenance-cli": "bash scripts/test-maintenance-cli.sh",
     "test:install": "bash scripts/test-install.sh",
     "test:convert-outputs": "bash scripts/test-convert-outputs.sh",
     "validate:workflows": "node scripts/validate-workflows.js",

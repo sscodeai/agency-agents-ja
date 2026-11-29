@@ -37,7 +37,7 @@ const { AGENT_CATEGORIES, listMarkdownFiles, parseFrontmatter } = require('./lib
 const DEFAULT_REF = 'upstream/main';
 const DEFAULT_LOCK = 'upstream-content-lock.json';
 
-function usage() {
+function usage(stream = console.log) {
   const lines = [
     'Usage: node scripts/check-upstream-content.js [options]',
     '',
@@ -54,7 +54,7 @@ function usage() {
     '  --root <dir>       Repository root (default: current directory)',
     '  --help             Show this help',
   ];
-  console.log(lines.join('\n'));
+  stream(lines.join('\n'));
 }
 
 function parseArgs(argv) {
@@ -416,7 +416,7 @@ function main() {
     options = parseArgs(process.argv.slice(2));
   } catch (error) {
     console.error(error.message);
-    usage();
+    usage(console.error);
     process.exit(1);
   }
 
