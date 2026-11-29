@@ -4,6 +4,10 @@ All notable changes to `agency-agents-ja` are recorded here.
 
 ## Unreleased
 
+- Added `upstream-content-lock.json` and `scripts/check-upstream-content.js`: path parity now has a body-level counterpart. Each adapted agent records the upstream blob it was reviewed against (184 reviewed / 99 pending at bootstrap); `report:upstream-content` prints the review queue and `accept:upstream-content` records a review. CI fails when an upstream body changes without a review, including for paths that are still pending. `check-upstream-content:local` enforces lock completeness without needing an upstream ref.
+- Added an adapted-depth ratchet to `scripts/check-adapted-quality.js`: adapted agents need `## 作業手順` and at least 56 lines. The 185 legacy thin agents are listed in `scripts/adapted-depth-backlog.txt`; a new thin agent fails, and an entry that no longer needs the exemption also fails so it is removed.
+- Documented the upstream review workflow, the lock format, the bootstrap caveat, and the depth ratchet in `docs/upstream-content-sync.md` and `CONTRIBUTING.md`.
+
 - Added two workflows: `workflows/japan-market-entry-readiness.yaml` (market research → entry/localization → pricing → legal → security → 90-day plan) and `workflows/collaboration-integration-review.yaml` (requirements → security → cross-tool integration → API test → observability → rollout).
 - Added evaluation fixtures for the Japan market entry/localization strategist and the cross-tool collaboration integration engineer. They cover fabricated market data, translation-only launches, legal overconfidence, partner economics, notification fan-out, webhook signature verification, retry/idempotency, and tenant/PII boundaries.
 - Added role boundary notes between the Japan market researcher, market-entry/localization strategist, and product marketing manager, and between the single-tool LINE WORKS integrator and the cross-tool collaboration integration engineer.

@@ -198,6 +198,24 @@ bash scripts/test-convert-outputs.sh --update
 Commit the updated `scripts/convert-outputs.sha256` with the converter change so
 reviewers can see which tool outputs changed.
 
+## Upstream content sync and adapted depth
+
+Path parity is not body parity. When you add or review an adapted agent, keep
+`upstream-content-lock.json` in sync so a later upstream body change fails CI
+instead of silently leaving the Japanese version stale.
+
+```bash
+npm run report:upstream-content
+npm run accept:upstream-content -- <upstream_path>
+npm run check:upstream-content
+```
+
+Adapted agents also need `## 作業手順` and at least 56 lines. Legacy thin agents
+are tracked in `scripts/adapted-depth-backlog.txt`; new thin agents fail CI.
+Deepen an agent and remove its backlog line in the same commit. See
+[docs/upstream-content-sync.md](docs/upstream-content-sync.md) for the review
+workflow and the bootstrap caveat.
+
 ## Release
 
 `v*` tag pushes publish the package to npm through
