@@ -24,6 +24,13 @@ jobs:
       - name: Validate agent files
         run: scripts/validate.sh
 
+      - name: Check upstream content lock
+        run: |
+          git remote add upstream https://github.com/msitarzewski/agency-agents.git || \
+            git remote set-url upstream https://github.com/msitarzewski/agency-agents.git
+          git fetch --depth=1 upstream main:refs/remotes/upstream/main
+          npm run check:upstream-content
+
       - name: Validate generated integrations
         run: npm run check:generated-integrations
 

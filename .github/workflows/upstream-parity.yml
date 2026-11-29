@@ -23,3 +23,6 @@ jobs:
 
       - name: Compare upstream agent paths
         run: npm run check:upstream-parity
+
+      - name: Compare upstream agent bodies against the content lock
+        run: npm run check:upstream-content

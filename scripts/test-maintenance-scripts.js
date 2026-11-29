@@ -21,8 +21,8 @@ function writeAgent(baseDir, relPath, body) {
   writeFileSync(fullPath, body, 'utf8');
 }
 
-function minimalAgent({ status = 'adapted', adaptedSection = true, guardrail = false } = {}) {
-  return [
+function minimalAgent({ status = 'adapted', adaptedSection = true, guardrail = false, thin = false } = {}) {
+  const lines = [
     '---',
     'name: テスト agent',
     'description: テスト用 agent。',
@@ -40,15 +40,24 @@ function minimalAgent({ status = 'adapted', adaptedSection = true, guardrail = f
     '',
     'テスト用です。',
     '',
-    adaptedSection ? '## Adapted 実務基準' : '',
-    adaptedSection ? '' : '',
-    adaptedSection ? '- テスト基準を確認してください。' : '',
-    '',
-    guardrail ? '## 高リスク運用ガードレール' : '',
-    guardrail ? '' : '',
-    guardrail ? '- 高リスク時は escalation してください。' : '',
-    '',
-  ].filter(line => line !== '').join('\n');
+  ];
+
+  if (!thin) {
+    lines.push('## 作業手順', '', '1. テストする。', '');
+  }
+  if (adaptedSection) {
+    lines.push('## Adapted 実務基準', '', '- テスト基準を確認してください。', '');
+  }
+  if (guardrail) {
+    lines.push('## 高リスク運用ガードレール', '', '- 高リスク時は escalation してください。', '');
+  }
+  if (!thin) {
+    // Keep the fixture above MIN_ADAPTED_LINES so it exercises the deep path.
+    while (lines.length < 60) lines.push(`- 確認項目 ${lines.length}`);
+    lines.push('');
+  }
+
+  return lines.join('\n');
 }
 
 function expectPass(name, fn) {
@@ -90,6 +99,7 @@ expectPass('maintenance scripts parse as valid JavaScript', () => {
   run('node', ['--check', 'scripts/check-package-files.js']);
   run('node', ['--check', 'scripts/check-readme-references.js']);
   run('node', ['--check', 'scripts/check-repo-metadata.js']);
+  run('node', ['--check', 'scripts/check-upstream-content.js']);
   run('node', ['--check', 'scripts/check-upstream-parity.js']);
   run('node', ['--check', 'scripts/lib/agent-stats.js']);
   run('node', ['--check', 'scripts/sync-readme-stats.js']);
@@ -268,6 +278,116 @@ try {
   }, 'upstream skeleton agents are not allowed');
 } finally {
   rmSync(fixture, { recursive: true, force: true });
+}
+
+const depthFixture = mkdtempSync(join(tmpdir(), 'agency-agents-ja-depth-'));
+
+try {
+  mkdirSync(join(depthFixture, 'scripts'), { recursive: true });
+  writeAgent(depthFixture, 'engineering/thin-agent.md', minimalAgent({ thin: true }));
+
+  expectFail('adapted quality check rejects thin adapted agents outside the backlog', () => {
+    run('node', [join(root, 'scripts/check-adapted-quality.js')], { cwd: depthFixture });
+  }, 'adapted agent is too thin');
+
+  writeFileSync(join(depthFixture, 'scripts/adapted-depth-backlog.txt'), 'engineering/thin-agent.md\n', 'utf8');
+  expectPass('adapted quality check accepts a backlogged thin adapted agent', () => {
+    run('node', [join(root, 'scripts/check-adapted-quality.js')], { cwd: depthFixture });
+  });
+
+  writeAgent(depthFixture, 'engineering/thin-agent.md', minimalAgent());
+  expectFail('adapted quality check rejects a stale backlog entry', () => {
+    run('node', [join(root, 'scripts/check-adapted-quality.js')], { cwd: depthFixture });
+  }, 'stale');
+} finally {
+  rmSync(depthFixture, { recursive: true, force: true });
+}
+
+function gitFixture(cwd, args) {
+  return run('git', args, { cwd }).trim();
+}
+
+function writeContentLock(cwd, lock) {
+  writeFileSync(join(cwd, 'upstream-content-lock.json'), `${JSON.stringify(lock, null, 2)}\n`, 'utf8');
+}
+
+const contentFixture = mkdtempSync(join(tmpdir(), 'agency-agents-ja-content-'));
+
+try {
+  gitFixture(contentFixture, ['init', '-q']);
+  gitFixture(contentFixture, ['config', 'user.email', 'test@example.com']);
+  gitFixture(contentFixture, ['config', 'user.name', 'Test']);
+  writeFileSync(join(contentFixture, 'upstream-test.md'), '# Upstream v1\n', 'utf8');
+  writeAgent(contentFixture, 'engineering/adapted-agent.md', [
+    '---',
+    'name: テスト adapted',
+    'description: テスト用。',
+    'emoji: 🧪',
+    'color: blue',
+    'source: upstream',
+    'upstream_path: upstream-test.md',
+    'upstream_name: Upstream Test',
+    'translation_status: adapted',
+    '---',
+    '',
+    '# テスト adapted',
+    '',
+  ].join('\n'));
+  gitFixture(contentFixture, ['add', '.']);
+  gitFixture(contentFixture, ['commit', '-q', '-m', 'v1']);
+  const v1Blob = gitFixture(contentFixture, ['rev-parse', 'HEAD:upstream-test.md']);
+
+  writeContentLock(contentFixture, {
+    baseline: 'fixture',
+    reviewed: { 'upstream-test.md': v1Blob },
+    pending: {},
+  });
+  expectPass('upstream content lock accepts a reviewed blob', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD'], { cwd: contentFixture });
+  });
+
+  writeFileSync(join(contentFixture, 'upstream-test.md'), '# Upstream v2\n', 'utf8');
+  gitFixture(contentFixture, ['add', '.']);
+  gitFixture(contentFixture, ['commit', '-q', '-m', 'v2']);
+  expectFail('upstream content lock rejects a changed reviewed body', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD'], { cwd: contentFixture });
+  }, 'upstream body changed');
+
+  expectPass('upstream content lock --accept records a reviewed change', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD', '--accept', 'upstream-test.md'], {
+      cwd: contentFixture,
+    });
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD'], { cwd: contentFixture });
+  });
+
+  const v2Blob = gitFixture(contentFixture, ['rev-parse', 'HEAD:upstream-test.md']);
+  writeContentLock(contentFixture, {
+    baseline: 'fixture',
+    reviewed: {},
+    pending: { 'upstream-test.md': v2Blob },
+  });
+  expectPass('upstream content lock accepts an unchanged pending blob', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD'], { cwd: contentFixture });
+  });
+
+  writeFileSync(join(contentFixture, 'upstream-test.md'), '# Upstream v3\n', 'utf8');
+  gitFixture(contentFixture, ['add', '.']);
+  gitFixture(contentFixture, ['commit', '-q', '-m', 'v3']);
+  expectFail('upstream content lock rejects new drift on a pending path', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD'], { cwd: contentFixture });
+  }, 'pending path changed upstream');
+
+  writeContentLock(contentFixture, { baseline: 'fixture', reviewed: {}, pending: {} });
+  expectFail('upstream content lock --local rejects a missing entry', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--local'], { cwd: contentFixture });
+  }, 'no upstream content lock entry');
+
+  expectPass('upstream content lock --write adds a missing entry as reviewed', () => {
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--ref', 'HEAD', '--write'], { cwd: contentFixture });
+    run('node', [join(root, 'scripts/check-upstream-content.js'), '--local'], { cwd: contentFixture });
+  });
+} finally {
+  rmSync(contentFixture, { recursive: true, force: true });
 }
 
 function writeWorkflowFixture(baseDir, workflowText, exampleText = workflowText) {
