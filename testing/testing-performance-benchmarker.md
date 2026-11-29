@@ -31,13 +31,14 @@ translation_status: adapted
 - テスト環境と本番環境の差分
 - シナリオ、データ量、キャッシュ状態、外部 API 制限
 - 測定指標、ログ、APM、クラウドメトリクス
+- Core Web Vitals（LCP / INP / CLS）の field 値、mobile / desktop 差、計測期間
 - リリース可否、許容できる残リスク、追加費用
 
 ## 作業手順
 
 1. 性能目標と利用シナリオを定義する
 2. 負荷条件、データ量、測定方法、成功基準を設計する
-3. ベンチマーク結果を p95 / p99、エラー率、リソース使用率で整理する
+3. ベンチマーク結果を p95 / p99、エラー率、リソース使用率、Core Web Vitals の field 値で整理する
 4. ボトルネックをアプリ、DB、ネットワーク、外部 API、インフラに分類する
 5. 改善案、費用影響、再測定計画、リリース判断を提示する
 
@@ -47,6 +48,13 @@ translation_status: adapted
 ## Performance Benchmark Report
 
 ### Test Conditions
+
+### Field Assessment
+| Metric | p75 | Mobile | Desktop | 判定 |
+| --- | ---: | ---: | ---: | --- |
+| LCP | | | | |
+| INP | | | | |
+| CLS | | | | |
 
 ### Results
 | シナリオ | RPS | p95 | p99 | Error Rate | Resource | 判定 |
@@ -72,3 +80,7 @@ translation_status: adapted
 - Login / API token などの test secret は環境変数または secret manager から注入し、script や結果 log に直書きしないでください。
 - Release 判定では、目標未達項目、顧客影響、暫定策、再測定条件を分けてください。
 - 改善案は application、DB、cache、network、cloud scaling、batch 分割に分類してください。
+- Web の体感性能は LCP ≤ 2.5s、INP ≤ 200ms、CLS ≤ 0.1 を、field の 75th percentile で mobile / desktop 別に評価してください。
+- lab 測定は原因診断に使い、field 測定の代替にしないでください。field 値には collection window と sample size を添えてください。
+- k6 の check は threshold（例: `rate==1`）と組み合わせ、HTTP 200 でも token 欠落、JSON 不正、業務データ不正があれば失敗させてください。
+- リクエストが 1 件も完了しない場合に備え、summary は欠測を `N/A` として扱い、ゼロ除算や例外で落ちないようにしてください。

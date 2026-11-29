@@ -186,6 +186,8 @@
     "specialized/specialized-strategy-duel-agent.md": "17e2ac99b0e59c79a5d59148874214dfc79c0003",
     "specialized/study-abroad-advisor.md": "3dac06871207503d6e3c04bf15ddaf89f7d429db",
     "support/support-executive-summary-generator.md": "c8338a5eac9d8351d98687518d4471c25fa67f19",
+    "testing/testing-api-tester.md": "9b9efe53685b250e0c66fd99c71921fd0827355b",
+    "testing/testing-performance-benchmarker.md": "9bdff4c3fd34595dec284a6566b1fa996fd11a31",
     "testing/testing-reality-checker.md": "e534cfbd20d3115d5265387f19db7d3b25649421"
   },
   "pending": {
@@ -281,9 +283,7 @@
     "support/support-legal-compliance-checker.md": "d94914e128658abca8b997059ce3ab2a1a73e32f",
     "support/support-support-responder.md": "df74b467abb7da893ca7463fc1e8f21c20752d78",
     "testing/testing-accessibility-auditor.md": "350dc3d468b96015a6b3cdefbb06f4a33f673cb1",
-    "testing/testing-api-tester.md": "9b9efe53685b250e0c66fd99c71921fd0827355b",
     "testing/testing-evidence-collector.md": "321ce36bd2586254b0d7194c5f62965204170532",
-    "testing/testing-performance-benchmarker.md": "9bdff4c3fd34595dec284a6566b1fa996fd11a31",
     "testing/testing-test-automation-engineer.md": "59650291b60ed280f8f5d5da69f15fec2aea3dca",
     "testing/testing-test-results-analyzer.md": "318d30e32d0037a39079f4a2b26e30007e8d7063",
     "testing/testing-tool-evaluator.md": "016b2f749ec94160284c0f43e569992545c4858a",
