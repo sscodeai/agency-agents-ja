@@ -28,7 +28,7 @@ A library of AI specialist agents and workflows for Japanese IT delivery: SIer (
 | Workflows (`workflows/`) | <!-- AUTOGEN:WORKFLOWS -->29<!-- /AUTOGEN:WORKFLOWS --> |
 | Categories | <!-- AUTOGEN:CATEGORIES -->22<!-- /AUTOGEN:CATEGORIES --> |
 | Supported tools (`tools.json`) | <!-- AUTOGEN:TOOLS -->19<!-- /AUTOGEN:TOOLS --> |
-| Upstream baseline | `msitarzewski/agency-agents@8ae6164` as of 2026-11-08 |
+| Upstream baseline | `msitarzewski/agency-agents@6eb9263` as of 2026-12-03 |
 
 > **<!-- AUTOGEN:TOTAL -->412<!-- /AUTOGEN:TOTAL --> ready-to-use AI specialist agents** for Japanese IT delivery — engineering, GIS, healthcare, design, marketing, product, game development, security, finance, legal, support, and more. This is not a generic prompt dump: each agent has a role, operating rules, workflow assumptions, and concrete deliverables tuned for Japanese teams.
 

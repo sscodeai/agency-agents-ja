@@ -17,7 +17,6 @@ engineering/engineering-code-reviewer.md
 engineering/engineering-codebase-onboarding-engineer.md
 engineering/engineering-data-engineer.md
 engineering/engineering-data-visualization-engineer.md
-engineering/engineering-database-optimizer.md
 engineering/engineering-database-reliability-engineer.md
 engineering/engineering-desktop-app-engineer.md
 engineering/engineering-developer-tooling-engineer.md

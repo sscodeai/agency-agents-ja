@@ -1,6 +1,6 @@
 {
-  "baseline": "8ae6164602c95ca78828b148b9052460ee426885",
-  "locked_at": "2026-11-29",
+  "baseline": "6eb926312021d8389d5d5748bc00ff1570cbaf4e",
+  "locked_at": "2026-12-03",
   "note": "Upstream blob SHA each local upstream_path was reviewed against. `pending` is the legacy review queue: a new upstream blob for a pending path also fails the check.",
   "reviewed": {
     "academic/academic-anthropologist.md": "f9c811f2ff7802f05e9450423c4b98ae6a08be31",
@@ -22,6 +22,7 @@
     "engineering/engineering-code-reviewer.md": "fb93291f4b94a8d5687aa1cc0d05741c3352dd22",
     "engineering/engineering-codebase-onboarding-engineer.md": "cc36ec153ebe38ebf51515d8591a44e1213e5aa1",
     "engineering/engineering-data-visualization-engineer.md": "2cc24e7c0a91c7b132a9ce568983ebabda8a1e3d",
+    "engineering/engineering-database-optimizer.md": "076e778b3a6378f3ecd3715910988cd6fe3d60e6",
     "engineering/engineering-drupal-performance.md": "889d72dca34306442aa9c4d282aea9bcab02d4e6",
     "engineering/engineering-drupal-shopping-cart.md": "60d478e038c4a689a7390e0389e0ff0886e8739f",
     "engineering/engineering-electrical-engineer.md": "bb490e003bcd6e5f54f35cc0450961b9d05a19a6",
@@ -200,7 +201,6 @@
     "engineering/engineering-autonomous-optimization-architect.md": "9350ee662f3761f3175f37d76cf932fe1b2dc01a",
     "engineering/engineering-backend-architect.md": "e9272ed505b03f8487fc78715d69847b9a7c0d06",
     "engineering/engineering-data-engineer.md": "a09bd2c4d8934e30e36f18c1a6be5206327c7cb9",
-    "engineering/engineering-database-optimizer.md": "d1c0198598a7ad154175cc3e5fbc2904bdb5cff4",
     "engineering/engineering-database-reliability-engineer.md": "1025d7626f716091cff18f982bec4758ad59a849",
     "engineering/engineering-desktop-app-engineer.md": "9c94b4966a465079ece45583a074e6c12ddd58b6",
     "engineering/engineering-developer-tooling-engineer.md": "f737e1c6347463a542240b4273a47d64d60ef16a",
