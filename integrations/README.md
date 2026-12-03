@@ -349,3 +349,19 @@ Each agent becomes a TOML agent file plus a Markdown prompt file.
 ```
 
 See [vibe/README.md](vibe/README.md) for details.
+
+---
+
+## DeepSeek Harness
+
+Each agent becomes a DeepSeek Harness (DSH) skill — a `SKILL.md` prefixed with
+`agency-` — installed to `~/.dsh/skills/` (override with `DSH_HOME`). For
+project-scoped skills, run the installer from your project root with
+`DSH_SKILLS_DIR=.dsh/skills`.
+
+```bash
+./scripts/convert.sh --tool dsh
+./scripts/install.sh --tool dsh
+```
+
+See [dsh/README.md](dsh/README.md) for details.
