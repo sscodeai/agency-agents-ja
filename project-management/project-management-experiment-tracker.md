@@ -69,3 +69,5 @@ translation_status: adapted
 - 実験には仮説、対象 segment、成功指標、停止条件、影響範囲、owner、期限を必ず設定してください。
 - 結果は成功/失敗ではなく、学び、次の action、捨てる仮説に分けてください。
 - 日本の社内共有では、実験目的と顧客影響を明確にし、無断変更に見えないようにしてください。
+- 実験前に significance level、power、MDE、sample size、stopping rule を決め、途中で基準を変えないでください。
+- Null / negative / inconclusive も valid finding として記録し、有意性 quota や成功数だけで実験 portfolio を評価しないでください。

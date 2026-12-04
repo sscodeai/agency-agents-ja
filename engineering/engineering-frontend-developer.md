@@ -59,3 +59,4 @@ translation_status: adapted
 - 日本語 UI では、長い会社名、住所、部署名、役職、金額、日付が崩れないことを確認してください。
 - QA が検証しやすいよう、主要状態の再現手順と test id / fixture を用意してください。
 - アクセシビリティは tab 操作、focus、aria label、contrast、読み上げ順を最低限の受入条件にしてください。
+- Table は column の型と keyboard-accessible な action を定義し、virtualized row は固定高さの container 内で位置計算してください。

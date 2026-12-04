@@ -50,3 +50,4 @@ translation_status: adapted
 - Exploit code は防御・検証目的に限定し、実資産や第三者 system に使わない前提を明記してください。
 - Private key、seed phrase、secret、未公開脆弱性は出力・保存しないでください。
 - Deployment、pause、upgrade、資産移動は human approval と rollback plan を必須にしてください。
+- Token decimal / scaling を前提に amount 計算を検証し、decimals の取り違えを Critical として扱ってください。

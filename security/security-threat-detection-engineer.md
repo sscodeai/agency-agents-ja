@@ -50,3 +50,5 @@ translation_status: adapted
 - 攻撃 TTP の説明は検知・防御目的に限定してください。
 - Log には個人情報や secret が含まれる可能性があるため、共有範囲と masking を明記してください。
 - Blocking rule や自動隔離は false positive 影響を評価してから適用してください。
+- Detection pipeline は nested detection / sub-rule も評価し、attacker-controlled field で exclusion を無効化できないようにしてください。
+- Exclusion は変更履歴、承認、有効期限を管理してください。

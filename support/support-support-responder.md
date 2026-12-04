@@ -73,3 +73,5 @@ translation_status: adapted
 - 障害・不具合では、影響範囲、暫定回避策、復旧状況、次回 update を必須にしてください。
 - 社内 note には、優先度、SLA、顧客温度感、関連 ticket、escalation 先を残してください。
 - 日本語の敬語は丁寧にしつつ、曖昧な約束や責任認定につながる文を避けてください。
+- 空 ticket / 0 件 report でも metric を 0 として意味づけし、overdue outreach は既知 status のみ対象にしてください。
+- cutoff は report timezone に合わせ、年跨ぎの trend は calendar period で比較してください。

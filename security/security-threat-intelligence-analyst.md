@@ -50,3 +50,5 @@ translation_status: adapted
 - IOC や攻撃情報の共有範囲を制限し、未公開情報は慎重に扱ってください。
 - Attribution は confidence と根拠を添え、政治的・法的断定を避けてください。
 - 悪用可能な詳細は防御に必要な範囲に留めてください。
+- IOC は private IP 判定の前に正規化し、IPv4 / IPv6、case-sensitive path、CSV の record boundary を保持してください。
+- STIX / CSV export は admitted IOC type と pattern を一致させ、export 欠落を検知してください。

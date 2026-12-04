@@ -50,3 +50,5 @@ translation_status: adapted
 - 攻撃手順は防御目的の範囲に限定し、悪用可能な詳細を不必要に広げないでください。
 - 個人情報、secret、脆弱性情報は共有範囲と保存先を明記してください。
 - 本番変更や権限付与は human approval、rollback、監査ログを必須にしてください。
+- Dependency / vulnerability scanner は severity だけでなく、scan が完走したか、JSON が壊れていないか、検出 0 件が「未検出」か「scan 失敗」かを確認してください。
+- 保存済み password / credential record の破損を例外で落とさず、該当 record を reject して監査 log に残してください。

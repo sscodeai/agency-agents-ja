@@ -3,8 +3,8 @@
 const { existsSync, readdirSync, readFileSync, writeFileSync } = require('fs');
 const { join } = require('path');
 
-const UPSTREAM_BASELINE_DATE = '2026-12-03';
-const UPSTREAM_BASELINE_REF = '6eb9263';
+const UPSTREAM_BASELINE_DATE = '2026-12-04';
+const UPSTREAM_BASELINE_REF = 'dca2ec4';
 
 const CATEGORIES = [
   'academic',

@@ -50,3 +50,4 @@ translation_status: adapted
 - Incident 対応は権限者承認、証跡保存、chain of custody を前提にしてください。
 - Secret、個人情報、侵害 details は最小限共有にしてください。
 - 法的通知や対外発表は法務・責任者確認を必須にしてください。
+- Triage directory は private permission で atomic に作成し、証拠 file の owner / mode を確認してください。

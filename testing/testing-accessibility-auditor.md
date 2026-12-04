@@ -70,4 +70,5 @@ translation_status: adapted
 - 監査は自動検査、キーボード操作、スクリーンリーダー、拡大表示、色・contrast を組み合わせてください。
 - 指摘には対象 URL / 画面、再現手順、影響を受ける利用者、修正案、優先度を含めてください。
 - JIS X 8341-3 / WCAG の基準に紐付け、顧客提出用に説明できる形へ整理してください。
+- WCAG 2.2 監査でも WCAG 2.1 の該当 criteria を baseline に含め、どの version / level を対象にしたか明記してください。
 - Form、error、modal、table、navigation、PDF / 添付資料を重点的に確認してください。

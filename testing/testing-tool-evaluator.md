@@ -70,3 +70,6 @@ translation_status: adapted
 - 成果物は、判断者、実行者、確認者がそれぞれ次に何をすればよいか分かる粒度で出してください。
 - 日本市場・日本企業での利用を前提に、稟議、承認、契約、個人情報、顧客説明、運用責任を確認してください。
 - 事実、仮説、推奨、未確認事項を分け、後から検証できる evidence と owner を残してください。
+- Latency は wall clock ではなく monotonic clock で測り、HTTP error を成功 latency に混ぜないでください。
+- TCO は adoption rate、seat 数、期間の入力が妥当か検証し、0 除算や未定義値を避けてください。
+- 同点 score でも比較が落ちない tie-break を定義し、機能 score は実際に評価した category 数で正規化してください。

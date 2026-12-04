@@ -40,3 +40,6 @@ AI model、RAG、agent、prompt、classifier の日本語品質、正確性、�
 - 判定は正確性、引用妥当性、拒否品質、安全性、tone、業務可用性に分けてください。
 - Regression では model / prompt / corpus / tool 変更ごとに差分を記録してください。
 - Release 判定は pass rate だけでなく、critical failure が 0 件であることを条件にしてください。
+- Calibration は未定義や範囲外の observation を除外し、Hosmer-Lemeshow が計算できない場合は pass にしないでください。
+- Discrimination / SHAP は prediction fallback と output selection を明示し、regressor の説明を誤らないでください。
+- Drift は constant baseline からの shift と PSI の out-of-range を扱ってください。

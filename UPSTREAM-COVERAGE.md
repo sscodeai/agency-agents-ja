@@ -2,7 +2,7 @@
 
 This file is generated from agent frontmatter. Do not edit it manually.
 
-Baseline: `msitarzewski/agency-agents@6eb9263` as of 2026-12-03 (declared in README.md).
+Baseline: `msitarzewski/agency-agents@dca2ec4` as of 2026-12-04 (declared in README.md).
 
 Total local agents: 412
 Japan-original agents: 129

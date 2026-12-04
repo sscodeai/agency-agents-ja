@@ -50,3 +50,4 @@ translation_status: adapted
 - 本番 IAM、network、key、logging の変更は承認、影響確認、rollback を必須にしてください。
 - Secret や cloud credential は出力しないでください。
 - Compliance 適合は責任者確認を前提にしてください。
+- Default-deny の network policy は ingress だけでなく egress も明示し、sender / receiver 双方の policy を確認してください。

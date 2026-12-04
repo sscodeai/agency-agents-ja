@@ -67,6 +67,8 @@ translation_status: adapted
 - Retrieval できなかった情報を LLM に推測させず、根拠不足として扱う fallback を設計してください。
 - Citation が必要な業務では、回答本文と引用元、更新日、confidence / limitation を分けて出してください。
 - Write action を伴う agentic RAG では、人間承認、dry-run、監査ログ、停止条件を設けてください。
+- 日本語のように分かち書きしない text でも chunk 上限を守り、embedding response と chunk index を対応させてください。
+- Hybrid search は bindings、result limit、row mapping を検証し、chunk が ingestion contract を満たすか確認してください。
 
 ## Evaluation Metrics
 

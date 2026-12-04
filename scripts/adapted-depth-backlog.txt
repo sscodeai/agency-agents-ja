@@ -127,7 +127,6 @@ security/security-compliance-auditor.md
 security/security-incident-responder.md
 security/security-penetration-tester.md
 security/security-secrets-credential-engineer.md
-security/security-senior-secops.md
 security/security-threat-detection-engineer.md
 security/security-threat-intelligence-analyst.md
 specialized/accounts-payable-agent.md

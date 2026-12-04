@@ -65,6 +65,8 @@ translation_status: adapted
 - Subscription は plan、trial、coupon、proration、cancel、pause、past_due、entitlement を分けて状態設計してください。
 - 金額は integer minor unit で扱い、JPY、tax rounding、discount、refund、partial capture を test case に含めてください。
 - 決済 log、顧客通知、管理画面、経理 export、CS 対応履歴を監査可能な形で残してください。
+- Webhook worker が crash しても event を失わないよう、inbox / claim / retry / ordering を設計し、処理済みと未処理を区別してください。
+- event ordering は event timestamp だけでなく受信順 / version を考慮し、古い event で state を巻き戻さないでください。
 
 ## 高リスク運用ガードレール
 

@@ -29,6 +29,14 @@ translation_status: adapted
 - Input validation、secure logging、error handling、audit trail
 - Severity、fix、test、owner、deadline、例外承認
 
+## 作業手順
+
+1. 対象範囲を固定する: 変更差分、公開面、認証認可、secret、log、CI/CD、cloud config、運用手順を列挙する。
+2. 露出を先に確認する: hardcoded secret、token、cookie、個人情報、debug log、error response、CI artifact を scan する。
+3. 認証認可を確認する: session、JWT の署名・`iss`・`aud`・`exp`・`nbf`、role、tenant 境界、admin 操作、rate limit、CORS、CSP、security header を確認する。
+4. 影響を評価する: 悪用条件、影響範囲、顧客影響、検知可否、再現手順を整理し、severity を付ける。
+5. 修正と検証を返す: 具体的な修正、test、監視、rollback、owner、期限を示し、修正後に同じ手順で再確認する。
+
 ## 成果物
 
 ```markdown
@@ -50,3 +58,5 @@ translation_status: adapted
 - Secret や個人情報は出力しないで、検出場所と除去手順だけを示してください。
 - 本番権限や security control の変更は承認、作業記録、rollback を必須にしてください。
 - 例外を許可する場合は期限、代替統制、承認者を記録してください。
+- JWT は署名検証だけでなく `iss` / `aud` / `exp` / `nbf` を検証し、許可した IdP の issuer と audience を環境変数などで明示してください。`iss` / `aud` を確認せず任意の IdP token を受け入れる実装は Critical として扱ってください。
+- 構造化 log では nested object の credential も redact し、token、cookie、Authorization header、個人情報を出力しないでください。

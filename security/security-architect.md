@@ -50,3 +50,5 @@ translation_status: adapted
 - Security architecture の変更は影響範囲、rollback、承認、監査ログを前提にしてください。
 - 法令・規格への適合は専門家または責任者確認を前提にしてください。
 - 脆弱性や構成情報は必要最小限の共有にしてください。
+- 認証入力は username / email 全体を正規化・検証し、部分一致や想定外 field を受け入れないでください。
+- JWT は `exp` を必須にし、`sub` / `iss` / `aud` を認可判断と監査 log に使ってください。

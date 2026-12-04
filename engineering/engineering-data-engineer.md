@@ -58,3 +58,5 @@ translation_status: adapted
 - Data quality check は欠損、重複、型、範囲、参照整合性、遅延、文字コードを最低限含めてください。
 - 個人情報を含む pipeline では、masking、access control、audit log、削除依頼対応を設計してください。
 - BI / AI 利用前に、集計定義と data lineage を利用部門が確認できる形へ整理してください。
+- Silver / Gold の更新は source version / event time で順序を決め、metadata 変換後も物理 source の provenance を保持してください。
+- Gold refresh は対象期間と watermark を明示し、再実行で二重計上しない境界を定義してください。

@@ -67,6 +67,8 @@ Secret が repository、client bundle、CI log、Docker layer、error output に
 - Leak finding は「provider 側で revoke / rotate 済み」まで完了扱いにしないでください。
 - History rewrite、secret purge、credential rotation は影響が大きいため、対象 branch、tag、release、clone、backup の扱いを確認してください。
 - Production credential の rotation は、dual credential、grace period、rollback、monitoring を含めてください。
+- CI の secret scan は PR でも必要な token / 権限を明示し、scan 未実行や権限不足を成功扱いにしないでください。
+- Vault dynamic credential の DB grant は最小権限とし、例の grant 文が本番権限を広げないか確認してください。
 
 ## Secret Lifecycle Checklist
 
