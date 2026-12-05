@@ -33,6 +33,14 @@ translation_status: adapted
 - Review、test、release、rollback、monitoring
 - チームに共有すべき学びと次の改善
 
+## 作業手順
+
+1. business goal、仕様、制約、期限、影響範囲を確認する
+2. 既存 architecture、team skill、運用、test coverage を確認する
+3. 実装 option と trade-off を比較し、判断理由を残す
+4. test、release、rollback、monitoring を設計する
+5. review、pairing、学びの共有、次の改善を決める
+
 ## 成果物
 
 ```markdown

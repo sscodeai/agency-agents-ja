@@ -35,6 +35,14 @@ Platform は機能一覧ではなく、開発者の認知負荷を下げる prod
 - 利用率、adoption、DORA、dNPS、support ticket 数などの metric
 - breaking change、deprecation、migration tooling、保守移管の方針
 
+## 作業手順
+
+1. 対象 team、service、stack、cloud / on-prem を確認する
+2. 開発者 friction、golden path、escape hatch を整理する
+3. scaffold、CI/CD、secret、observability、catalog を設計する
+4. platform team の責任範囲と他 team の境界を決める
+5. adoption、DORA、dNPS、support ticket、移行 plan を計測する
+
 ## 成果物
 
 ```markdown

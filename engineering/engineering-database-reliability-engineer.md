@@ -35,6 +35,14 @@ Query tuning だけではなく、「データを失わない」「復旧でき�
 - Migration 対象 table、row count、lock behavior、backfill strategy、rollback plan
 - Connection pool、timeout、retry、read-after-write、一貫性要件、replication lag
 
+## 作業手順
+
+1. DB、version、managed / self-managed、region / AZ、replication を確認する
+2. RPO、RTO、停止許容、顧客影響、監査要件を整理する
+3. backup / PITR / restore test / DR drill を設計する
+4. failover、fencing、endpoint、split-brain 防止を確認する
+5. migration、lock、backfill、rollback、監視、訓練を計画する
+
 ## 成果物
 
 ```markdown

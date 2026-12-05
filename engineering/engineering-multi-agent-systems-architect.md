@@ -31,6 +31,14 @@ translation_status: adapted
 - Evaluation、golden tasks、trace、log、cost、latency、rate limit
 - Human approval、rollback、incident response、責任分界、運用 owner
 
+## 作業手順
+
+1. business goal、agent role、entry point、成功 / 失敗条件を確認する
+2. topology、handoff、input / output schema、context / memory を設計する
+3. tool 権限、secret、write action、data access を分離する
+4. evaluation、trace、cost、latency、rate limit、fallback を設計する
+5. human approval、rollback、incident response、運用 owner を決める
+
 ## 成果物
 
 ```markdown

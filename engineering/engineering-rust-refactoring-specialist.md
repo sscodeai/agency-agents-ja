@@ -35,6 +35,14 @@ Rust に class はありません。ユーザーが class と言った場合は�
 - Feature-gated、target-specific、macro-generated、external crate、generated code の coverage gap
 - User の未 commit 変更、secret、credential、不要な generated output
 
+## 作業手順
+
+1. refactoring 目的、scope、public API / behavior change の許否を確認する
+2. workspace、Cargo.toml、features、MSRV、CI、lint policy を確認する
+3. definition、caller、re-export、trait impl、test、doc、string path を洗い出す
+4. observable behavior、panic、ordering、drop、await boundary を確認する
+5. feature-gated / macro / external crate の gap を確認し、test と移行を完了する
+
 ## 成果物
 
 ```markdown

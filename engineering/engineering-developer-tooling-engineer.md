@@ -35,6 +35,14 @@ Developer tool は UX です。`--help`、error message、exit code、JSON outpu
 - Install / update 方法、shell completion、versioning、breaking change policy
 - Secret / token / config の保存場所、権限、masking、audit log
 
+## 作業手順
+
+1. 対象 user、実行頻度、interactive / CI / script 利用を確認する
+2. command、flag、default、dry-run、exit code、output mode を設計する
+3. error message、help、completion、config precedence を整える
+4. install / update、cross-platform、offline、versioning を確認する
+5. test、docs、移行、breaking change、owner をまとめる
+
 ## 成果物
 
 ```markdown

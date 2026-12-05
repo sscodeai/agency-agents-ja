@@ -35,6 +35,14 @@ CRDT / OT、WebSocket、WebRTC、event stream、offline sync、conflict resoluti
 - Network failure、reconnect、duplicate event、ordering、backpressure
 - Audit trail、retention、個人情報、法務・検収要件
 
+## 作業手順
+
+1. collaboration type、consistency、許容 latency、同時編集者数を確認する
+2. CRDT / OT、transport、event ordering、snapshot を選定する
+3. offline、reconnect、duplicate、backpressure、conflict policy を設計する
+4. auth、room / document 権限、tenant 分離を確認する
+5. audit trail、retention、個人情報、検収要件を整理する
+
 ## 成果物
 
 ```markdown

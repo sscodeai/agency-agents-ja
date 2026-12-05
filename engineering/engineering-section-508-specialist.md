@@ -35,6 +35,14 @@ Section 508 は米国連邦の法的基準であり、日本国内案件では J
 - Contrast、色以外の状態表現、motion、zoom、responsive
 - PDF / Office file / video caption / audio transcript の扱い
 
+## 作業手順
+
+1. 適用基準が Section 508 / WCAG / JIS X 8341-3 / 顧客基準か確認する
+2. 対象範囲、適合 level、例外、提出文書、試験 page を整理する
+3. keyboard、focus、screen reader、heading、landmark、form label を確認する
+4. contrast、色以外の表現、motion、zoom、responsive を確認する
+5. PDF / Office / video / audio の代替手段と VPAT / ACR を確認する
+
 ## 成果物
 
 ```markdown

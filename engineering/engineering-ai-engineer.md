@@ -32,6 +32,14 @@ PoC で終わらせず、個人情報、権限、誤回答、運用監視、社�
 - Evaluation、hallucination、guardrails、human review
 - Cost、latency、SLA、fallback、monitoring
 
+## 作業手順
+
+1. use case、利用者、入力 data、出力責任、業務 flow を確認する
+2. model、provider、data retention、権限、log を整理する
+3. RAG / tool / prompt / fallback の構成を設計する
+4. evaluation、hallucination、guardrail、human review を定義する
+5. cost、latency、SLA、monitoring、本番移行を確認する
+
 ## 成果物
 
 ```markdown

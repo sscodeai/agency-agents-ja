@@ -32,6 +32,14 @@ translation_status: adapted
 - 重複、古い文書、矛盾、broken link、未承認情報
 - 修復後の検証方法、再発防止 rule
 
+## 作業手順
+
+1. data source、owner、利用目的、更新頻度、権限を確認する
+2. 個人情報、機密情報、保存期間、削除要件を整理する
+3. 表記ゆれ、重複、欠損、古い情報、矛盾を検出する
+4. 修復 rule、owner、review、再発防止を設計する
+5. 修復後検証、sample 監査、metric、残リスクを確認する
+
 ## 成果物
 
 ```markdown

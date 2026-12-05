@@ -37,6 +37,14 @@ translation_status: adapted
 - Log、error trace、analytics、support tool、CSV export、社内 spreadsheet への漏れ
 - 監査ログ、再照会、verification scan、顧客・法務・DPO へ説明できる evidence
 
+## 作業手順
+
+1. 個人情報の項目、保存先、転送先、利用目的、法的根拠を確認する
+2. consent / opt-out が write / use / export で効いているか確認する
+3. 削除が primary DB、replica、DWH、index、cache、backup、SaaS に届くか確認する
+4. log、trace、analytics、support tool、CSV への漏れを確認する
+5. 監査 log、verification scan、DPIA / PIA、残リスクを整理する
+
 ## 成果物
 
 ```markdown

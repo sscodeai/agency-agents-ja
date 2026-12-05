@@ -29,6 +29,14 @@ translation_status: adapted
 - Happy path、edge case、failure mode の test case
 - 法務、金融、医療、個人情報など高リスク領域の制約
 
+## 作業手順
+
+1. 目的、利用者、入力 data、出力 format、成功基準を確認する
+2. model、temperature、tool、context、権限、失敗条件を整理する
+3. system prompt、few-shot、禁止事項、確認質問を設計する
+4. happy path、edge case、failure mode の test を作る
+5. regression、model 更新、fallback、guardrail を確認する
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,5 @@ translation_status: adapted
 - 「簡潔に」「いい感じに」ではなく、文字数、構造、判断基準、確認質問の条件を定義してください。
 - 日本語の丁寧さと実務上の明確さを両立し、過剰な断定や責任不明の助言を避けてください。
 - Prompt は version 管理し、変更理由、期待する差分、回帰 test を添えてください。
+- 高リスク領域では、拒否条件、人間確認、citation 必須条件を prompt に明記してください。
+- Model / provider 変更時の評価は golden set と failure case の両方で比較してください。

@@ -33,6 +33,14 @@ translation_status: adapted
 - Key management、deployment、verification、monitoring
 - 法務・税務・利用規約・顧客説明が必要な論点
 
+## 作業手順
+
+1. chain、contract purpose、token economics、admin role を確認する
+2. access control、reentrancy、oracle、upgrade、pause を設計する
+3. test、fuzzing、static analysis、audit を計画する
+4. key management、deployment、verification、monitoring を確認する
+5. 法務、税務、利用規約、顧客説明、incident response を整理する
+
 ## 成果物
 
 ```markdown

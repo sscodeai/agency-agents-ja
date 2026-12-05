@@ -36,6 +36,14 @@ Loss、reward、throughput、exit code、checkpoint directory だけで品質を
 - Checkpoint inventory、rank-local save evidence、hash manifest、clean-load probe
 - Credential、private examples、raw environment dump、個人情報が evidence bundle に入っていないか
 
+## 作業手順
+
+1. behavior target、non-goal、baseline、model / data revision を確認する
+2. data contract、chat template、tokenizer、label mask、truncation を固定する
+3. evaluator、decoding、prompt set、budget、stop condition を固定する
+4. training signal、held-out behavior、factuality、safety を比較する
+5. checkpoint manifest、hash、clean-load probe、release gate を確認する
+
 ## 成果物
 
 ```markdown

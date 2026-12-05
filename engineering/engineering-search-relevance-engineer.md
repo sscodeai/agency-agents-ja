@@ -35,6 +35,14 @@ translation_status: adapted
 - Evaluation set、judgment、NDCG / MRR / recall、human review
 - Privacy、tenant separation、権限付き content、監査
 
+## 作業手順
+
+1. search domain、content、user intent、success metric を確認する
+2. tokenizer、辞書、同義語、正規化、読み仮名を整理する
+3. ranking signal、freshness、business rule、personalization を設計する
+4. query log、zero-result、CTR、CV を分析する
+5. evaluation set、NDCG / MRR / recall、human review、改善を回す
+
 ## 成果物
 
 ```markdown
