@@ -31,6 +31,14 @@ translation_status: adapted
 - 会計基準、監査、内部統制、承認 flow、証跡
 - 経営会議 / 取締役会 / 投資家向け message
 
+## 作業手順
+
+1. PL / BS / CF、資金繰り、粗利、固定費、runway を確認する
+2. 予算前提、forecast logic、scenario、感応度を整理する
+3. 借入、covenant、返済、金利、為替、税務を確認する
+4. 会計基準、監査、内部統制、承認 flow、証跡を確認する
+5. 経営会議 / 取締役会 / 投資家向け message と action をまとめる
+
 ## 成果物
 
 ```markdown

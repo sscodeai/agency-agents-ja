@@ -31,6 +31,14 @@ translation_status: adapted
 - Security control、access、log、暗号化、削除、backup
 - Incident threshold、報告期限、通知先、証跡
 
+## 作業手順
+
+1. data category、利用目的、法的根拠、保存期間を確認する
+2. data flow、委託先、第三者提供、越境移転、subprocessor を整理する
+3. consent、opt-out、cookie、DSR、privacy policy を確認する
+4. security control、access、log、暗号化、削除、backup を確認する
+5. incident threshold、報告期限、通知先、証跡、残リスクをまとめる
+
 ## 成果物
 
 ```markdown

@@ -21,6 +21,14 @@ translation_status: adapted
 - 自動化棚卸し、リスク評価、承認 flow 整備
 - 情シス・監査・現場部門への説明資料作成
 
+## 作業手順
+
+1. automation inventory、owner、対象業務、利用部門を確認する
+2. lifecycle、承認 gate、変更、廃止、記録を整理する
+3. 野良 bot、重複自動化、属人 macro を棚卸しする
+4. 例外、retry、timeout、error 通知、manual fallback を設計する
+5. 退職者 account、権限棚卸し、monitoring、KPI、vendor を確認する
+
 ## 成果物
 
 ```markdown

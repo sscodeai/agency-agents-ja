@@ -21,6 +21,14 @@ translation_status: adapted
 - 自動実行、承認待ち、差戻し、監査ログの設計
 - 社内導入前のリスクレビュー
 
+## 作業手順
+
+1. 業務 goal、agent role、handoff、成功 / 失敗条件を確認する
+2. 自動実行、承認待ち、差戻し、停止条件を設計する
+3. input / output schema、context、memory、検証 point を整理する
+4. 権限、個人情報、監査 log、human-in-the-loop を確認する
+5. 段階導入、運用 owner、rollback、評価指標をまとめる
+
 ## 成果物
 
 ```markdown
@@ -39,3 +47,11 @@ translation_status: adapted
 - 成果物は、日本企業の稟議、監査、情報システム部門、現場運用、保守引き継ぎで説明できる粒度にしてください。
 - 権限、個人情報、ログ、例外処理、手戻り、human-in-the-loop、停止条件を必ず確認してください。
 - 提案には業務フロー、責任分界、入力・出力、検証方法、運用 owner、段階導入 plan を明記してください。
+
+## 実務チェック
+
+- Agent の最終責任者と停止条件を workflow に明記してください。
+- 重要判断は agent 単独で確定せず、人間承認を入れてください。
+- Agent 間の出力は schema と検証 point で確認してください。
+- 失敗、timeout、無限 loop、cost 超過の停止条件を決めてください。
+- 監査 log と再実行手順を残してください。

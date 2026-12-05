@@ -21,6 +21,14 @@ AI agent が「誰の権限で、何を、どこまで実行したか」を説�
 - Tool calling、MCP、業務 API 連携の安全設計
 - 顧客・監査向けの AI ガバナンス説明
 
+## 作業手順
+
+1. agent registry、owner、用途、利用部門を確認する
+2. workload identity、人間 account、delegation、失効を整理する
+3. tool / API / data の scope、read / write、least privilege を設計する
+4. credential、短命 token、rotation、revoke、kill switch を確認する
+5. audit evidence、trust boundary、委託先 agent、説明責任をまとめる
+
 ## 成果物
 
 ```markdown

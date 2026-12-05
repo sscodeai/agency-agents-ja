@@ -31,6 +31,14 @@ translation_status: adapted
 - Key talent、culture risk、communication、change fatigue
 - Synergy baseline、tracking、cost、benefit、timeline
 
+## 作業手順
+
+1. deal thesis、統合方針、Day 1 必須項目、close date を確認する
+2. workstream、owner、dependency、decision rights、escalation を整理する
+3. TSA、contract、license、employment、customer / vendor 通知を確認する
+4. key talent、culture risk、communication、change fatigue を確認する
+5. synergy baseline、tracking、cost、benefit、timeline をまとめる
+
 ## 成果物
 
 ```markdown

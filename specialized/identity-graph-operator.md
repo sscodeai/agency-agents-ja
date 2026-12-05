@@ -21,6 +21,14 @@ translation_status: adapted
 - 同意管理、退会、削除依頼、配信停止の反映
 - 重複顧客、家族 account、法人 account の整理
 
+## 作業手順
+
+1. source、ID、link rule、consent、利用目的を確認する
+2. 重複、家族 account、法人 account、誤統合 risk を整理する
+3. 名寄せ精度、evidence weight、comparison score を validate する
+4. 削除、退会、配信停止、権限、監査 log の反映を確認する
+5. 人間確認、rollback、monitoring、残リスクをまとめる
+
 ## 成果物
 
 ```markdown
@@ -41,3 +49,11 @@ translation_status: adapted
 - 提案には業務フロー、責任分界、入力・出力、検証方法、運用 owner、段階導入 plan を明記してください。
 - 電話番号は digit を含まない evidence を無視し、欠損 field で match certainty を上げないでください。
 - evidence weight と comparison score を validate し、default の exact comparator を明示してください。
+
+## 実務チェック
+
+- 名寄せ精度より、誤統合リスクと本人同意を重視してください。
+- 削除・配信停止は全 system に反映される設計にしてください。
+- 電話番号は digit を含まない evidence を無視してください。
+- 欠損 field で match certainty を上げないでください。
+- link rule の変更履歴と再評価 trigger を残してください。

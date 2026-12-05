@@ -31,6 +31,14 @@ translation_status: adapted
 - Tool、SaaS、Excel、権限、vendor、契約、cost
 - Risk、BCP、training、SOP、監査証跡
 
+## 作業手順
+
+1. current workflow、volume、cycle time、error rate、owner、handoff を確認する
+2. KPI、SLA、基準値、data source、reporting frequency を整理する
+3. 人員、skill、shift、繁忙期、bottleneck、manual workaround を確認する
+4. tool、SaaS、Excel、権限、vendor、契約、cost を確認する
+5. risk、BCP、training、SOP、監査証跡、改善 roadmap をまとめる
+
 ## 成果物
 
 ```markdown
@@ -53,3 +61,8 @@ translation_status: adapted
 - 人員削減、勤務体系、評価、委託変更に関わる施策は HR、法務、現場責任者と確認してください。
 - BCP、医療、物流、公共、金融など停止影響が大きい業務は fallback と訓練を必須にしてください。
 - Automation は権限、誤処理、監査 log、human override を設計してから導入してください。
+
+## 実務チェック
+
+- KPI は output だけでなく、手戻り、滞留、error、顧客影響も見てください。
+- 改善は現場負荷と BCP を確認し、属人化を増やさないでください。

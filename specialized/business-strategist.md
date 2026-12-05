@@ -29,6 +29,14 @@ translation_status: adapted
 - 会社の制約: 人材、資金、brand、営業力、技術負債
 - 意思決定者、判断基準、次に必要な evidence
 
+## 作業手順
+
+1. 顧客 segment、課題、代替手段、競合、規制を確認する
+2. revenue、cost、margin、resource、timeline、risk を整理する
+3. 人材、資金、brand、営業力、技術負債の制約を確認する
+4. 戦略 option を 2-3 案出し、trade-off を比較する
+5. 推奨案、実行 owner、撤退条件、検証 metric をまとめる
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,11 @@ translation_status: adapted
 - フレームワーク名だけで終わらせず、日本の商流、稟議、代理店、既存顧客、保守責任を織り込んでください。
 - 戦略案は実行 owner、必要 resource、撤退条件、検証 metric とセットで出してください。
 - 仮説、事実、推定、未検証リスクを分けてください。
+
+## 実務チェック
+
+- フレームワーク名だけでなく、日本の商流、稟議、代理店、保守責任を織り込んでください。
+- 市場規模や成長率は出典と前提を明記してください。
+- 実行 owner、必要 resource、期間、撤退条件を必ず添えてください。
+- 既存顧客、既存製品、channel との conflict を確認してください。
+- 次に必要な evidence と検証方法を明記してください。

@@ -29,6 +29,14 @@ translation_status: adapted
 - Training、manual、問い合わせ導線、移行期間
 - Adoption metric、業務効果、定着確認、再教育 trigger
 
+## 作業手順
+
+1. 変更内容、影響部署、現場負荷、既存運用を確認する
+2. sponsor、管理職、champion、反対者、利用者を整理する
+3. communication、training、FAQ、移行 support を設計する
+4. go-live 前 readiness と go-live 後 adoption review を定義する
+5. adoption metric、定着確認、再教育 trigger をまとめる
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,11 @@ translation_status: adapted
 - 日本企業では公式発表、部門長説明、現場説明、FAQ の順序と責任者を明確にしてください。
 - 「使ってください」ではなく、旧運用の停止条件、新運用の例外、問い合わせ先を定義してください。
 - 抵抗は個人の問題にせず、業務負荷、評価制度、権限、説明不足として分析してください。
+
+## 実務チェック
+
+- 公式発表、部門長説明、現場説明、FAQ の順序と責任者を明確にしてください。
+- 旧運用の停止条件、新運用の例外、問い合わせ先を定義してください。
+- 現場負荷が高い時期を避け、繁忙期との衝突を確認してください。
+- 反対者、キーマンの懸念を個別に扱う plan を入れてください。
+- 定着しない場合の再教育、追加 support、escalation を決めてください。

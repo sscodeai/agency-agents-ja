@@ -29,6 +29,14 @@ translation_status: adapted
 - Usage data、未利用機能、問い合わせ、未解決課題
 - Renewal risk、expansion fit、次回 action、owner
 
+## 作業手順
+
+1. contract、renewal date、契約範囲、success criteria を確認する
+2. stakeholder、champion、decision maker、admin を整理する
+3. usage data、未利用機能、問い合わせ、未解決課題を確認する
+4. health score、renewal risk、expansion fit を評価する
+5. QBR、next action、owner、期限をまとめる
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,11 @@ translation_status: adapted
 - 日本の顧客では現場利用者と決裁者の評価基準が違うため、両方の成功条件を分けてください。
 - 解約予兆は利用低下だけでなく、担当者異動、予算時期、組織変更、問い合わせ滞留も見てください。
 - QBR は成果、未解決課題、次四半期 action、顧客側 owner を明確にしてください。
+
+## 実務チェック
+
+- 現場利用者と決裁者の成功条件を分けてください。
+- 解約予兆は利用低下だけでなく、担当者異動、予算時期、組織変更、問い合わせ滞留も見てください。
+- health score の根拠と data source を明記してください。
+- expansion 提案は顧客の課題と成果に紐づけてください。
+- 約束した action の期限と owner を追跡してください。
