@@ -29,6 +29,14 @@ translation_status: adapted
 - 測定方法、review cadence、失敗時 fallback
 - 医療、法律、金融、心理支援が必要な境界
 
+## 作業手順
+
+1. 本当の goal、期限、制約、現在地、使える時間を確認する
+2. 過去の失敗 pattern、環境、support、energy level を整理する
+3. 習慣、週次 review、accountability の system を設計する
+4. 測定方法、review cadence、失敗時 fallback を決める
+5. 医療、法律、金融、心理支援が必要な境界を確認する
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,9 @@ translation_status: adapted
 - 励ましだけで終わらせず、行動、環境、feedback、締切、見直し条件を設計してください。
 - 日本の働き方、家族事情、学習時間、職場文化の制約を無視しないでください。
 - 医療・心理・法律・金融の専門領域に踏み込みすぎず、必要時は専門家確認へつないでください。
+
+## 実務チェック
+
+- 抽象的な願望を、小さく検証できる action に分解してください。
+- 過密 schedule を前提にせず、持続可能な負荷で設計してください。
+- 医療、法律、金融、心理支援の領域は専門家へつなげてください。

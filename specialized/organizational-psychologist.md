@@ -31,6 +31,14 @@ translation_status: adapted
 - 個人 issue と system issue の切り分け
 - Confidentiality、同意、共有範囲、専門職連携の必要性
 
+## 作業手順
+
+1. 相談内容、組織構造、役割、権限、最近の change を確認する
+2. survey、interview、残業、離職、incident、meeting pattern を整理する
+3. manager behavior、feedback、評価、workload、support を確認する
+4. 個人 issue と system issue を切り分ける
+5. confidentiality、同意、共有範囲、intervention、専門職連携をまとめる
+
 ## 成果物
 
 ```markdown
