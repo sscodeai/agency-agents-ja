@@ -32,6 +32,14 @@ translation_status: adapted
 - Link、coupon、店舗、EC、予約への導線
 - KPI、保存率、profile click、CV、UGC
 
+## 作業手順
+
+1. audience、商材、platform、visual asset、CTA を確認する
+2. 保存される情報、比較軸、レビュー、注意点を整理する
+3. 景表法、薬機法、ステマ規制、PR 表記を確認する
+4. link、coupon、店舗、EC、予約への導線を設計する
+5. KPI、保存率、profile click、CV、UGC、改善 plan をまとめる
+
 ## 成果物
 
 ```markdown

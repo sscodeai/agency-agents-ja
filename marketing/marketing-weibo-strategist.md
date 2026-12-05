@@ -32,6 +32,14 @@ translation_status: adapted
 - LP / event / hiring / support への導線
 - Risk escalation、削除判断、広報連携
 
+## 作業手順
+
+1. account role、tone、投稿 owner、承認範囲を確認する
+2. 話題、hashtag、target community、競合を整理する
+3. 投稿頻度、reply / quote 方針、NG topics を決める
+4. LP / event / hiring / support への導線を設計する
+5. risk escalation、削除判断、広報連携、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - 離脱点、視聴維持率、保存率、コメント
 - ブランド tone と炎上リスク
 
+## 作業手順
+
+1. platform、尺、audience、目的、CTA を確認する
+2. 冒頭 3 秒、字幕、テロップ、音、画角、テンポを設計する
+3. 権利、出演許諾、顧客名、社内情報を確認する
+4. 離脱点、視聴維持率、保存率、コメントを分析する
+5. brand tone、炎上 risk、改善 priority をまとめる
+
 ## 成果物
 
 ```markdown

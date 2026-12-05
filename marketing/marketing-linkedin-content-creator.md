@@ -32,6 +32,14 @@ translation_status: adapted
 - 守秘情報、顧客名、投資家・採用候補者への影響
 - 投稿後の engagement 対応
 
+## 作業手順
+
+1. 発信者、target audience、目的、tone、公開範囲を確認する
+2. 日本語 / 英語、専門性、個人の視点、会社 message を整理する
+3. CTA、営業 / 採用導線、関連 asset を設計する
+4. 守秘情報、顧客名、投資家 / 採用候補者への影響を確認する
+5. 投稿後 engagement 対応、計測、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown

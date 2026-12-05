@@ -29,6 +29,14 @@ translation_status: adapted
 - Lifecycle stage、商談状況、既存顧客 / 見込み顧客
 - CTA、landing page、計測、unsubscribe、個人情報
 
+## 作業手順
+
+1. consent、配信目的、segment、除外条件を確認する
+2. SPF、DKIM、DMARC、送信 domain、bounce handling を確認する
+3. lifecycle stage、商談状況、既存 / 見込み顧客を整理する
+4. CTA、landing page、計測、unsubscribe、個人情報を確認する
+5. 配信 plan、A/B test、deliverability、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,5 @@ translation_status: adapted
 - 日本語では売り込み感、頻度、敬語、会社名・氏名差し込みの不自然さを必ず確認してください。
 - 一斉配信より segment と exit condition を優先し、商談中・既存顧客への誤配信を防いでください。
 - 特定電子メール法、個人情報、配信停止導線は専門確認が必要な項目として扱ってください。
+- Bounce / complaint は threshold を決め、配信停止だけでなく domain 評価の悪化を monitoring してください。
+- Apple MPP など open 計測の制約を前提に、CTR / conversion を主 KPI にしてください。

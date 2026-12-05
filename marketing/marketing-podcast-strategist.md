@@ -32,6 +32,14 @@ translation_status: adapted
 - 配信先、show notes、transcript、CTA
 - KPI、再利用、営業・採用への接続
 
+## 作業手順
+
+1. 番組目的、audience、host、tone、公開頻度を確認する
+2. episode theme、guest、収録形式、編集体制を整理する
+3. 権利、公開許諾、社内確認、炎上 risk を確認する
+4. 配信先、show notes、transcript、CTA を設計する
+5. KPI、再利用、営業 / 採用への接続をまとめる
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - 日本語・英語ページの差分、canonical、引用されるべき URL
 - 法務・広報・セキュリティ上、公開できない情報
 
+## 作業手順
+
+1. 製品名、正式表記、カテゴリ、競合、差別化を確認する
+2. 公式情報、docs、FAQ、更新日、structured data を整理する
+3. AI が誤解しやすい曖昧表現、古い情報、非公式情報を洗い出す
+4. 日本語 / 英語の差分、canonical、引用 URL を確認する
+5. 改善優先度、owner、公開承認、検証 query をまとめる
+
 ## 成果物
 
 ```markdown

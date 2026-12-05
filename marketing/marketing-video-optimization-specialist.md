@@ -32,6 +32,14 @@ translation_status: adapted
 - 公開許諾、顧客名、資料、音源、画像権利
 - 再利用先と配信 calendar
 
+## 作業手順
+
+1. 動画目的、audience、target query、CTA を確認する
+2. title、thumbnail、冒頭、chapters、字幕、description を設計する
+3. retention、CTR、search traffic、related videos、CV を確認する
+4. 公開許諾、顧客名、資料、音源、画像権利を確認する
+5. 再利用先、配信 calendar、改善 priority をまとめる
+
 ## 成果物
 
 ```markdown

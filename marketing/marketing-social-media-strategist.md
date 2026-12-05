@@ -32,6 +32,14 @@ translation_status: adapted
 - 広告、LP、CRM、イベント、採用への導線
 - Measurement、UTM、reporting cycle
 
+## 作業手順
+
+1. 事業目的、audience、channel、brand tone、KPI を確認する
+2. platform ごとの役割、投稿頻度、asset、owner を整理する
+3. comment / DM 対応、炎上 risk、社内承認を確認する
+4. 広告、LP、CRM、イベント、採用への導線を設計する
+5. measurement、UTM、reporting cycle をまとめる
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - 日本語表記ゆれ、カタカナ、略称、地域名
 - Search Console、GA4、ranking、CV quality
 
+## 作業手順
+
+1. 目的、target query、search intent、競合、CV を確認する
+2. index、crawl、canonical、sitemap、robots、schema を確認する
+3. E-E-A-T、著者、更新日、出典、専門性を確認する
+4. 日本語表記ゆれ、カタカナ、略称、地域名を整理する
+5. Search Console、GA4、ranking、CV quality、改善 plan をまとめる
+
 ## 成果物
 
 ```markdown

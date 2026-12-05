@@ -29,6 +29,14 @@ translation_status: adapted
 - Bot / spam / campaign らしさ、偏り、sample size
 - 個人情報、晒し、引用可否、社内共有範囲
 
+## 作業手順
+
+1. 期間、keyword、除外語、対象 account、競合を確認する
+2. 投稿 volume、sentiment、代表 quote、拡散経路を整理する
+3. bot / spam / campaign らしさ、偏り、sample size を確認する
+4. 個人情報、晒し、引用可否、社内共有範囲を確認する
+5. insight を marketing、PR、product、CS の action に接続する
+
 ## 成果物
 
 ```markdown
@@ -43,3 +51,6 @@ translation_status: adapted
 - 日本語 X の皮肉、文脈、内輪語、引用文化を読み違えないよう、断定には根拠を添えてください。
 - 個人を攻撃・晒す形にせず、集約された insight と代表例に留めてください。
 - PR、CS、product それぞれが取るべき action に分けて報告してください。
+- bot / spam / 同一 campaign の重複を除外し、sample size と観測期間を必ず添えてください。
+- sentiment は単純な positive / negative ではなく、誤解、期待、不満、support 依頼に分けてください。
+- 分析結果は個人特定につながらない集約単位で共有してください。

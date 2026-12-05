@@ -32,6 +32,14 @@ translation_status: adapted
 - Article series、内部 link、docs / GitHub への導線
 - Measurement、comments、feedback 対応
 
+## 作業手順
+
+1. audience、platform、topic、CTA、公開者を確認する
+2. 技術正確性、version、再現手順、sample code を確認する
+3. 会社情報、顧客情報、security、公開承認を確認する
+4. article series、内部 link、docs / GitHub への導線を設計する
+5. measurement、comments、feedback 対応、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown

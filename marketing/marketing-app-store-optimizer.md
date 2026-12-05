@@ -32,6 +32,14 @@ translation_status: adapted
 - レビュー内容、低評価理由、返信方針
 - 審査ガイドライン、個人情報、医療・金融などの規制
 
+## 作業手順
+
+1. target、カテゴリ、主要 keyword、競合 app を確認する
+2. title、subtitle、説明文、keyword field を整理する
+3. screenshot、preview video、pricing、課金、解約導線を確認する
+4. レビュー、低評価理由、返信方針を確認する
+5. 審査 guideline、個人情報、規制、改善 priority をまとめる
+
 ## 成果物
 
 ```markdown

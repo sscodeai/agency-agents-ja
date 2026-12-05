@@ -32,6 +32,14 @@ translation_status: adapted
 - 撮影・編集体制、公開頻度、出演者確認
 - 権利、資料、顧客名、公開許諾
 
+## 作業手順
+
+1. channel 目的、audience、CTA、既存動画実績を確認する
+2. title、thumbnail、冒頭 15 秒、chapters、概要欄、字幕を設計する
+3. YouTube search、related videos、SNS / メルマガ導線を確認する
+4. 撮影・編集体制、公開頻度、出演者確認を整理する
+5. 権利、資料、顧客名、公開許諾、KPI を確認する
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - 出典、数値根拠、ブランドガイドライン
 - 再利用先、公開日、承認者
 
+## 作業手順
+
+1. 投稿目的、audience、媒体、CTA、KPI を確認する
+2. 1 枚目 hook、各 slide message、最終 CTA を設計する
+3. 日本語文字量、視認性、余白、smartphone 表示を確認する
+4. 出典、数値根拠、brand guideline を確認する
+5. 再利用先、公開日、承認者、検証指標をまとめる
+
 ## 成果物
 
 ```markdown

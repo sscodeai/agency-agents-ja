@@ -32,6 +32,14 @@ translation_status: adapted
 - 撮影 asset、権利、出演許諾、顧客名
 - KPI、計測、改善 cycle
 
+## 作業手順
+
+1. account 目的、audience、brand tone、投稿頻度を確認する
+2. Feed、Reels、Stories、Highlights の役割を整理する
+3. visual rule、caption、hashtag、CTA、UGC を設計する
+4. 撮影 asset、権利、出演許諾、顧客名を確認する
+5. KPI、計測、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown

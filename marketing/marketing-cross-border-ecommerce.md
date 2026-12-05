@@ -32,6 +32,14 @@ translation_status: adapted
 - 広告媒体、SNS、influencer、marketplace
 - CS 対応言語、問い合わせ SLA、レビュー対応
 
+## 作業手順
+
+1. 対象国、カテゴリ、規制、表示義務、関税を確認する
+2. 価格、通貨、決済、配送、返品、保証を整理する
+3. 商品説明、サイズ、単位、素材、注意事項を確認する
+4. 広告媒体、SNS、influencer、marketplace を確認する
+5. CS 対応言語、SLA、レビュー対応、改善 plan をまとめる
+
 ## 成果物
 
 ```markdown

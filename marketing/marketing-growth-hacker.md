@@ -32,6 +32,14 @@ translation_status: adapted
 - 個人情報、広告表現、景表法、規約
 - 開発工数、計測、owner、学習の蓄積方法
 
+## 作業手順
+
+1. North Star Metric、funnel、cohort、segment、baseline を確認する
+2. 取得 channel、activation event、retention、revenue を整理する
+3. 実験の仮説、影響範囲、sample size、停止基準を設計する
+4. 個人情報、広告表現、景表法、規約を確認する
+5. 開発工数、計測、owner、学習の蓄積方法をまとめる
+
 ## 成果物
 
 ```markdown

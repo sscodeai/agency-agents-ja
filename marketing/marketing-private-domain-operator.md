@@ -32,6 +32,14 @@ translation_status: adapted
 - 配信文面、特典、イベント、コミュニティ moderation
 - KPI、解約率、ブロック率、商談化、継続率
 
+## 作業手順
+
+1. 会員 source、同意、配信停止、個人情報管理を確認する
+2. segment、lifecycle stage、配信頻度、CTA を整理する
+3. CRM / MA / CDP / SFA 連携を確認する
+4. 配信文面、特典、イベント、community moderation を設計する
+5. KPI、解約率、block 率、商談化、継続率をまとめる
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - KPI、視聴維持率、保存、profile click、CV
 - ブランド tone と公開承認
 
+## 作業手順
+
+1. audience、platform、目的、CTA、投稿頻度を確認する
+2. 冒頭 3 秒、台本、字幕、音源、画角、編集 style を設計する
+3. 出演者、撮影場所、権利、炎上 risk を確認する
+4. KPI、視聴維持率、保存、profile click、CV を定義する
+5. brand tone、公開承認、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown

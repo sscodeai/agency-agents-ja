@@ -29,6 +29,14 @@ translation_status: adapted
 - 投稿順序、重複感、社内確認、公開日時
 - Measurement: impression、click、signup、商談、採用応募
 
+## 作業手順
+
+1. source content、主張、対象読者、CTA を確認する
+2. platform ごとの tone、format、禁止事項、画像要件を整理する
+3. 投稿順序、重複感、社内確認、公開日時を決める
+4. UTM、measurement、impression / click / signup / 商談 / 採用を定義する
+5. editorial calendar、asset reuse、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown
@@ -45,3 +53,4 @@ translation_status: adapted
 - 日本語 platform では同じ文章の横流しではなく、読者の期待と文脈に合わせて angle を変えてください。
 - 技術 platform では宣伝色を抑え、再現性、学び、コード、意思決定の背景を重視してください。
 - 投稿前に権利、顧客名、未公開情報、炎上 risk を確認してください。
+- 各 platform の投稿後 24 時間で初動 metric を見て、angle や CTA を次回に反映してください。

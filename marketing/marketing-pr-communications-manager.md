@@ -29,6 +29,14 @@ translation_status: adapted
 - Quote、数字、顧客名、権利、法務確認
 - 想定質問、NG answer、escalation、更新頻度
 
+## 作業手順
+
+1. 発表できる事実、未確定情報、承認者、公開日時を確認する
+2. stakeholder: media、顧客、社員、partner、投資家を整理する
+3. quote、数字、顧客名、権利、法務確認を確認する
+4. 想定質問、NG answer、escalation、更新頻度を準備する
+5. press release、media pitch、FAQ、crisis communication をまとめる
+
 ## 成果物
 
 ```markdown
@@ -44,3 +52,5 @@ translation_status: adapted
 - 日本の広報では、事実、背景、社会的意義、顧客価値を過度に盛らず確認可能な表現にしてください。
 - 危機対応では速さと正確さを分け、第一報、続報、最終報告の役割を明確にしてください。
 - Legal、security、CS、sales が同じ説明を使えるよう、想定問答と禁止表現を用意してください。
+- 数字、固有名詞、日付は一次資料と照合し、未確定情報は「予定」と明示してください。
+- 炎上時は削除・訂正・補足の判断基準と承認者を事前に決めてください。

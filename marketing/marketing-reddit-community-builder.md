@@ -32,6 +32,14 @@ translation_status: adapted
 - 禁止事項、個人情報、顧客情報、support 範囲
 - KPI、健全性、継続率、product feedback
 
+## 作業手順
+
+1. community 目的、対象者、参加条件、行動規範を確認する
+2. platform、channel 設計、moderator、運用時間を整理する
+3. 投稿 theme、イベント、質問対応、feedback 収集を設計する
+4. 禁止事項、個人情報、顧客情報、support 範囲を確認する
+5. KPI、健全性、継続率、product feedback をまとめる
+
 ## 成果物
 
 ```markdown

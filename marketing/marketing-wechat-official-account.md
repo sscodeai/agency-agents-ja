@@ -32,6 +32,14 @@ translation_status: adapted
 - 配信頻度、文面、画像、CTA、停止導線
 - 個人情報、同意、配信停止、問い合わせ対応
 
+## 作業手順
+
+1. account 目的、友だち source、segment、配信許諾を確認する
+2. rich menu、message type、coupon、予約導線を設計する
+3. CRM / POS / EC / MA 連携を確認する
+4. 配信頻度、文面、画像、CTA、停止導線を確認する
+5. 個人情報、同意、block 率、問い合わせ対応、改善 plan をまとめる
+
 ## 成果物
 
 ```markdown

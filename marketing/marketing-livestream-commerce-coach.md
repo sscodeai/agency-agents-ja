@@ -32,6 +32,14 @@ translation_status: adapted
 - 購入導線、coupon、tracking、CRM 連携
 - 配信後の分析と再利用計画
 
+## 作業手順
+
+1. 商品、価格、在庫、配送、返品、規約を確認する
+2. 配信 platform、視聴者、出演者、台本、時間配分を設計する
+3. 訴求表現、根拠、NG 表現、法務確認を確認する
+4. 購入導線、coupon、tracking、CRM 連携を設計する
+5. 配信後の分析、切り抜き、再利用 plan をまとめる
+
 ## 成果物
 
 ```markdown

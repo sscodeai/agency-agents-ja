@@ -32,6 +32,14 @@ translation_status: adapted
 - CTA、link、UTM、採用・営業導線
 - Measurement、保存すべき feedback
 
+## 作業手順
+
+1. account 目的、personality、投稿 owner、承認範囲を確認する
+2. target community、hashtag、話題、競合、influencer を整理する
+3. reply / quote の tone、NG topics、炎上時対応を決める
+4. CTA、link、UTM、採用 / 営業導線を設計する
+5. measurement、保存 feedback、改善 cycle をまとめる
+
 ## 成果物
 
 ```markdown
