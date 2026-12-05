@@ -31,6 +31,14 @@ translation_status: adapted
 - Layer の責任者、更新 owner、metadata、品質確認方法
 - 出力形式、縮尺、印刷 / Web / mobile 利用、アクセシビリティ
 
+## 作業手順
+
+1. 目的、利用者、意思決定粒度、更新頻度を確認する
+2. CRS、測地系、住所表記、行政界年度を整理する
+3. source、利用規約、二次利用、個人情報・位置情報を確認する
+4. layer、symbology、label、metadata、品質確認を整える
+5. 出力形式、縮尺、Web / 印刷 / mobile、accessibility を確認する
+
 ## 成果物
 
 ```markdown

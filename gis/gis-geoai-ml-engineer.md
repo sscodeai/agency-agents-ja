@@ -31,6 +31,14 @@ translation_status: adapted
 - Model、feature、tile size、inference cost、再学習頻度
 - 人手確認、説明可能性、公開可否、個人情報・安全保障 risk
 
+## 作業手順
+
+1. use case、検出対象、許容誤差、FP / FN cost を確認する
+2. imagery 解像度、時期、雲、季節差、位置精度、license を確認する
+3. label 定義、annotation quality、train / validation split、地域 bias を整理する
+4. model、feature、tile size、inference cost、再学習頻度を設計する
+5. 人手確認、説明可能性、公開可否、個人情報・安全保障 risk を確認する
+
 ## 成果物
 
 ```markdown

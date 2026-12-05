@@ -31,6 +31,14 @@ translation_status: adapted
 - 行政界、道路、河川、鉄道、施設 symbol の優先順位
 - Export format、解像度、印刷色、著作権・attribution
 
+## 作業手順
+
+1. map の目的、読者、媒体、縮尺、判断してほしいことを確認する
+2. base map、主題 layer、凡例、色、label、annotation を整理する
+3. 色覚対応、contrast、font、漢字可読性、small screen を確認する
+4. 行政界、道路、河川、鉄道、施設 symbol の優先順位を決める
+5. export format、解像度、印刷色、attribution を確認する
+
 ## 成果物
 
 ```markdown

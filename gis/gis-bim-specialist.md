@@ -31,6 +31,14 @@ translation_status: adapted
 - 属性 mapping、ID、更新 owner、handover 要件、維持管理 data
 - File size、viewer、権限、license、長期保管、納品基準
 
+## 作業手順
+
+1. 利用目的、LOD、必要属性、座標系、原点、単位を確認する
+2. IFC / CityGML / Shapefile / GeoPackage / point cloud の形式を整理する
+3. BIM local coordinate と GIS real-world coordinate を対応づける
+4. 属性 mapping、ID、更新 owner、handover 要件を設計する
+5. file size、viewer、権限、license、長期保管、納品基準を確認する
+
 ## 成果物
 
 ```markdown

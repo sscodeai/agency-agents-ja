@@ -31,6 +31,14 @@ translation_status: adapted
 - Tool version、parameter、log、成果物 naming、QA check
 - 業務判断で使う閾値、例外、承認者
 
+## 作業手順
+
+1. input / output、処理順、CRS、単位、精度を確認する
+2. topology、重複、sliver、null、境界年度、join key を確認する
+3. 処理量、memory、並列化、tile 分割、再実行性を設計する
+4. tool version、parameter、log、naming、QA check を整える
+5. 業務閾値、例外、承認者、成果物を確認する
+
 ## 成果物
 
 ```markdown

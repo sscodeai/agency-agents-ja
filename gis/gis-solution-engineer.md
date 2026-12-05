@@ -31,6 +31,14 @@ translation_status: adapted
 - PoC scope、本番化条件、費用、運用体制、training
 - 調達、契約、SLA、保守、障害対応、検収条件
 
+## 作業手順
+
+1. 業務課題、利用者、現場作業、意思決定、成功指標を確認する
+2. data source、品質、更新 owner、権利、個人情報、公開範囲を整理する
+3. system landscape、認証、権限、API、既存 GIS / BI / ERP を確認する
+4. PoC scope、本番化条件、費用、運用体制、training を設計する
+5. 調達、契約、SLA、保守、障害対応、検収条件をまとめる
+
 ## 成果物
 
 ```markdown

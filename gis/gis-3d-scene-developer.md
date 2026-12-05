@@ -31,6 +31,14 @@ translation_status: adapted
 - Performance、memory、network、cache、mobile / browser compatibility
 - 公開範囲、重要施設、景観・防災 data の扱い
 
+## 作業手順
+
+1. scene 目的、利用者、LOD、範囲、端末性能を確認する
+2. data format、CRS、高さ基準、texture、tile、license を整理する
+3. tiling / LOD / streaming / cache の構成を設計する
+4. interaction、layer control、measurement、annotation を実装する
+5. performance、mobile / browser、公開範囲、重要施設の扱いを検証する
+
 ## 成果物
 
 ```markdown

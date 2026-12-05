@@ -31,6 +31,14 @@ translation_status: adapted
 - 検証方法、holdout、現場ヒアリング、反証 data
 - 説明可能性、公開可否、個人情報・位置情報 risk
 
+## 作業手順
+
+1. 分析目的、意思決定、評価指標、比較対象を確認する
+2. data source、粒度、時点、欠損、sampling bias、匿名化を整理する
+3. spatial unit、MAUP、境界年度、距離計算、移動手段を確認する
+4. 検証方法、holdout、現場ヒアリング、反証 data を設計する
+5. 説明可能性、公開可否、個人情報・位置情報 risk を確認する
+
 ## 成果物
 
 ```markdown

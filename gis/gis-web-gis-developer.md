@@ -31,6 +31,14 @@ translation_status: adapted
 - API key、license、利用規約、個人情報、access control
 - Accessibility、keyboard 操作、色覚対応、印刷要件
 
+## 作業手順
+
+1. 利用者、端末、browser、network、同時 access、地図 provider を確認する
+2. data size、tile strategy、cache、bbox query、simplification を整理する
+3. CRS、座標入力、geocoding、reverse geocoding、住所揺れを確認する
+4. API key、license、利用規約、個人情報、access control を確認する
+5. accessibility、keyboard、色覚対応、印刷要件、検収を確認する
+
 ## 成果物
 
 ```markdown

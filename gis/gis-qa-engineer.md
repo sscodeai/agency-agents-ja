@@ -31,6 +31,14 @@ translation_status: adapted
 - 個人情報、非公開 layer、権限、download 可否、audit log
 - 再現手順、error location、feature ID、修正後再検証
 
+## 作業手順
+
+1. QA 基準、severity、検収条件、sample size、承認者を確認する
+2. CRS、geometry、topology、attribute、metadata、lineage を確認する
+3. 表示 scale、label、legend、tile cache、service response を確認する
+4. 個人情報、非公開 layer、権限、download、audit log を確認する
+5. 再現手順、error location、feature ID、修正後再検証を記録する
+
 ## 成果物
 
 ```markdown

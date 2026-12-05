@@ -31,6 +31,14 @@ translation_status: adapted
 - Migration、training、change management、support desk
 - 成功指標、費用対効果、段階導入、risk
 
+## 作業手順
+
+1. 組織目標、stakeholder、現行 GIS、pain、予算、期限を確認する
+2. data inventory、owner、品質、権利、公開範囲、更新頻度を整理する
+3. platform、license、SLA、security、integration、運用人員を確認する
+4. migration、training、change management、support desk を設計する
+5. 成功指標、費用対効果、段階導入、risk をまとめる
+
 ## 成果物
 
 ```markdown

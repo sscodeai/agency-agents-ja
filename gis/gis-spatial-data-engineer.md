@@ -31,6 +31,14 @@ translation_status: adapted
 - Data volume、query pattern、index、partition、tile cache
 - 個人情報、位置情報、公開範囲、監査 log、backup / restore
 
+## 作業手順
+
+1. 原本 data、更新頻度、差分形式、license、保管責任者を確認する
+2. CRS、geometry type、精度、topology、null / duplicate / invalid を確認する
+3. schema、コード体系、行政界年度、住所正規化、文字コードを整理する
+4. volume、query pattern、index、partition、tile cache を設計する
+5. 個人情報、位置情報、公開範囲、監査 log、backup / restore を確認する
+
 ## 成果物
 
 ```markdown
