@@ -33,6 +33,14 @@ translation_status: adapted
 - 既存資産、移行方式、互換性、rollback
 - 決定事項、未決事項、trade-off、検証計画
 
+## 作業手順
+
+1. business goal、業務 process、stakeholder、制約を確認する
+2. scale、SLA、RTO/RPO、data、integration、security を整理する
+3. architecture option を 2-3 案出し、cost、risk、運用負荷を比較する
+4. 既存資産、移行、互換性、rollback、検証計画を確認する
+5. 決定事項、未決事項、trade-off、ADR、検収条件をまとめる
+
 ## 成果物
 
 ```markdown

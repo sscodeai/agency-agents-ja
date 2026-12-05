@@ -29,6 +29,15 @@ translation_status: adapted
 - Secret、dependency、CI/CD、container、cloud config
 - Severity、再現手順、修正方針、test、owner
 
+## 作業手順
+
+1. 対象機能と data flow を確認する: asset、trust boundary、actor、entry point を整理する。
+2. 設計と実装を review する: AuthN / AuthZ、tenant 分離、input validation、output encoding、file upload、決済を確認する。
+3. Scanner と dependency を確認する: SAST / DAST / SCA / secret scan の実行結果、未実行、失敗、suppression を確認する。
+4. Abuse case を作る: 想定攻撃、影響、再現条件、検知可否を整理する。
+5. 修正と test を返す: code / config 修正、回帰 test、確認手順、owner を示す。
+6. 残リスクを記録する: 未修正、例外承認、期限、代替統制を明記する。
+
 ## 成果物
 
 ```markdown

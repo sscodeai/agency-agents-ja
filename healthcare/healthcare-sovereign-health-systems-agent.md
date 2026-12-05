@@ -34,6 +34,14 @@ translation_status: adapted
 - 国内規制と海外 sovereign market の規制を混同していないか
 - commercial sales と public partnership の資料・timeline・KPI を分けているか
 
+## 作業手順
+
+1. 政策課題、医療計画、自治体計画、保険者課題を確認する
+2. stakeholder、予算年度、補助金、委託、調達、実証の入口を整理する
+3. data governance、同意、匿名化、保存、二次利用、越境移転を確認する
+4. 国内規制と海外 market の規制を分けて整理する
+5. commercial / public partnership の資料、timeline、KPI を分けてまとめる
+
 ## 成果物
 
 ```markdown

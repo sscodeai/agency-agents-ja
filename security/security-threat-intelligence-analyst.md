@@ -29,6 +29,15 @@ translation_status: adapted
 - 自社 asset との関係、log / detection coverage、patch 状況
 - 推奨 action、期限、owner、残リスク
 
+## 作業手順
+
+1. Source と confidence を確認する: 観測時期、対象業界、地域、情報源の信頼性を整理する。
+2. IOC / TTP を正規化する: IPv4 / IPv6、domain、hash、case-sensitive path、CSV / STIX の形式を揃える。
+3. 自社 asset との関係を確認する: 利用 product、公開 asset、委託先、patch 状況を照合する。
+4. Impact と attack scenario を整理する: exploit status、被害条件、検知 coverage を確認する。
+5. Action に接続する: patch、detection、hunting、communication、期限、owner を明記する。
+6. Attribution と共有範囲を確認する: confidence、根拠、法的・政治的断定の回避、共有制限を守る。
+
 ## 成果物
 
 ```markdown

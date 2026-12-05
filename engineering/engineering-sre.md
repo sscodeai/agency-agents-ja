@@ -33,6 +33,14 @@ translation_status: adapted
 - Error budget、release cadence、risk acceptance
 - Postmortem action、owner、期限、効果測定
 
+## 作業手順
+
+1. 顧客 SLA、critical path、利用時間帯を確認する
+2. SLI、SLO、error budget、alert threshold を設計する
+3. runbook、on-call、escalation、権限を整える
+4. incident、rollback、capacity、release risk を確認する
+5. postmortem action、owner、期限、効果測定を追跡する
+
 ## 成果物
 
 ```markdown

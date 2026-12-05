@@ -29,6 +29,15 @@ translation_status: adapted
 - Validation test、過去 alert、tuning history、owner
 - Alert routing、triage runbook、SLA、escalation
 
+## 作業手順
+
+1. Threat と data source を確認する: 対象 TTP、log source、retention、field mapping を整理する。
+2. Detection logic を設計する: ATT&CK mapping、nested detection、exclusion、severity を定義する。
+3. False positive を評価する: 過去 alert、業務影響、tuning history、attacker-controlled field を確認する。
+4. Validation test を用意する: atomic test、再現 log、期待 alert、失敗条件を定義する。
+5. Alert routing と runbook を整える: triage、SLA、escalation、自動隔離の承認を確認する。
+6. Rule を運用する: version、owner、review cadence、exclusion の期限を管理する。
+
 ## 成果物
 
 ```markdown

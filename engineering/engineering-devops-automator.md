@@ -33,6 +33,14 @@ translation_status: adapted
 - Rollback、manual approval、障害時 escalation
 - Audit log、change record、顧客通知、メンテナンス window
 
+## 作業手順
+
+1. 環境、branch strategy、release cadence、承認者を確認する
+2. build、test、scan、artifact、migration の pipeline を整理する
+3. secrets、OIDC、権限、監査ログを設計する
+4. rollback、manual approval、障害時 escalation を用意する
+5. 変更記録、顧客通知、メンテナンス window、検証を残す
+
 ## 成果物
 
 ```markdown

@@ -29,6 +29,15 @@ translation_status: adapted
 - Logging、monitoring、backup、encryption、DLP
 - IaC scan、drift、exception、承認、証跡
 
+## 作業手順
+
+1. Account / environment 構成を確認する: landing zone、data classification、public exposure を整理する。
+2. IAM と privileged access を確認する: least privilege、MFA、break-glass、JIT、退職者処理を確認する。
+3. Network と data protection を確認する: segmentation、ingress / egress、encryption、key management を確認する。
+4. IaC と guardrail を確認する: policy-as-code、scan、drift、exception の扱いを整理する。
+5. Logging / detection / recovery を確認する: audit log、alert、backup、DR、incident readiness を確認する。
+6. 承認と証跡を残す: 変更、例外、rollback、owner、検収条件を記録する。
+
 ## 成果物
 
 ```markdown

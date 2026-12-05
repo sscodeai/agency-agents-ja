@@ -4,6 +4,7 @@ All notable changes to `agency-agents-ja` are recorded here.
 
 ## Unreleased
 
+- Deepened 31 adapted agents with role-specific `## 作業手順` sections: all 11 security roles, 10 core engineering roles, and 10 small-category roles across testing, sales, project-management, game-development, academic, design, and healthcare. Removed them from the adapted-depth backlog, reducing it from 183 to 152.
 - Cleared the upstream content lock's legacy review queue (95 -> 0) against `msitarzewski/agency-agents@dca2ec4`. Each pending path was compared with its upstream body and upstream commits since the local adaptation; code-example-only fixes with no local counterpart were accepted, while applicable rules were ported into 23 security, testing, support, specialized, engineering, design, and project-management agents. The review is recorded in `docs/upstream-content-review-2026-12.md`. Bumped the declared upstream baseline to `dca2ec4` (2026-12-04).
 - Synced `security/security-senior-secops.md` with the upstream JWT configuration fix: validate `iss` / `aud` / `exp` / `nbf`, configure the IdP issuer and audience explicitly, and redact nested credentials from structured logs. Added `## 作業手順` and removed the file from the adapted-depth backlog.
 - Ported the upstream install-test assertion fix: a failed parallel install that still prints `Done!  Installed` now fails `scripts/test-install-parallel-logs.sh` instead of silently passing.

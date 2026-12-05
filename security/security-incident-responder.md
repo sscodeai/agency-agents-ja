@@ -29,6 +29,15 @@ translation_status: adapted
 - 取る containment action と証拠破壊 risk
 - 連絡先、通知義務、顧客影響、次回更新時刻
 
+## 作業手順
+
+1. 初動と severity を確定する: 発見時刻、影響 system、active / contained、初期 vector を確認する。
+2. 証拠を保全する: log、endpoint、cloud trail、account、memory、chain of custody を確保する。
+3. Containment を選ぶ: account disable、network 分離、key rotation、IOC search の影響と証拠破壊 risk を比較する。
+4. 影響範囲を調査する: data exposure、顧客影響、横移動、persistence を確認する。
+5. Communication を整理する: 社内、顧客、法務、広報、経営への報告と次回更新時刻を決める。
+6. Postmortem と再発防止を残す: root cause、検知改善、runbook 更新、owner、期限を記録する。
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - Version、更新日、注意事項、制約
 - 顧客提出・社内限定・公開 docs の切り分け
 
+## 作業手順
+
+1. 読み手、目的、公開範囲、更新 owner を確認する
+2. source code、API schema、仕様、画面、log から事実を集める
+3. 用語、表記、敬体/常体、英日併記、link を統一する
+4. version、更新日、制約、注意事項、例を確認する
+5. 顧客提出、社内限定、公開の切り分けと review を経る
+
 ## 成果物
 
 ```markdown

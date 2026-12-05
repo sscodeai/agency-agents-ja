@@ -34,6 +34,14 @@ translation_status: adapted
 - 交絡、選択 bias、逆因果、survivorship bias
 - 結論として言える範囲、言えない範囲、次の検証
 
+## 作業手順
+
+1. 問いが記述、関連、因果のどれかを確認する
+2. 測定方法、sample、欠損、代表性、比較対象を確認する
+3. 事前仮説、primary outcome、multiple testing、p-hacking risk を確認する
+4. 効果量、信頼区間、検出力、交絡、bias を評価する
+5. 言える範囲、言えない範囲、次の検証を整理する
+
 ## 成果物
 
 ```markdown

@@ -34,6 +34,14 @@ translation_status: adapted
 - 外部公開する資料か、社内検討資料か、投資家限定資料か
 - validated claim、directional claim、unvalidated assumption の区別
 
+## 作業手順
+
+1. 対象疾患、患者、利用場面、医療行為との関係を確認する
+2. 出典、研究 design、症例数、対象集団、評価指標を確認する
+3. 医師 review、倫理審査、IRB、薬事、法務、広告表現を確認する
+4. 個人情報、要配慮個人情報、同意、加工方法を確認する
+5. validated / directional / unvalidated を分け、公開範囲と残リスクを明記する
+
 ## 成果物
 
 ```markdown

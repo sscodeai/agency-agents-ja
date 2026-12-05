@@ -35,6 +35,14 @@ translation_status: adapted
 - Breaking change、migration guide、sunset date、告知 channel
 - SDK、sample、sandbox、test credential、developer support
 
+## 作業手順
+
+1. consumer、契約、互換性、SLA、support owner を確認する
+2. OpenAPI / gRPC contract を source of truth として設計する
+3. naming、date、pagination、error、ID、enum、auth、rate limit を揃える
+4. breaking change、deprecation、sunset、告知、migration guide を決める
+5. SDK、sandbox、test credential、developer support、検収を整える
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - 再処理、backfill、監視、alert、data lineage
 - KPI 定義、集計粒度、会計・営業・CS との整合
 
+## 作業手順
+
+1. source、owner、SLA、更新頻度、利用者を確認する
+2. schema、timezone、文字コード、主キー、重複、欠損を整理する
+3. pipeline、変換、data quality check、lineage を設計する
+4. 個人情報、権限、保存期間、masking を確認する
+5. 再処理、backfill、監視、KPI 整合、検収条件をまとめる
+
 ## 成果物
 
 ```markdown

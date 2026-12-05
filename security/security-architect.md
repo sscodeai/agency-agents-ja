@@ -29,6 +29,15 @@ translation_status: adapted
 - Data at rest / in transit、key management、backup、retention
 - Security requirement、acceptance criteria、残リスク、owner
 
+## 作業手順
+
+1. Asset と business impact を確認する: 守る data、system、取引、顧客影響を整理する。
+2. Trust boundary と attacker path を描く: entry point、actor、network、委託先 access を可視化する。
+3. Control を設計する: AuthN / AuthZ、tenant 分離、key management、logging、backup、detection を要件化する。
+4. Attack / failure scenario で検証する: 権限昇格、横移動、data 持ち出し、insider risk を確認する。
+5. 要件と検収条件へ落とす: security requirement、test、証跡、owner、残リスクを設計書に残す。
+6. 実装 / 運用へ handoff する: AppSec、cloud、SOC、法務の責任分界を明記する。
+
 ## 成果物
 
 ```markdown

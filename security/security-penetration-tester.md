@@ -29,6 +29,15 @@ translation_status: adapted
 - Finding、attack chain、evidence、business impact、fix
 - 再現性、影響範囲、残リスク、再テスト結果
 
+## 作業手順
+
+1. Authorization と scope を確認する: 許可書、対象、禁止行為、時間帯、連絡先、停止条件を確認する。
+2. Recon と attack surface を整理する: 外部公開 asset、API、cloud、認証 flow を列挙する。
+3. 脆弱性を検証する: IDOR、SSRF、injection、file upload、auth bypass、misconfiguration を安全に確認する。
+4. Attack chain と impact を整理する: 再現手順、必要権限、影響 data、business impact を記録する。
+5. 修正と再テストを返す: fix、verification、残リスク、検知可否を明示する。
+6. Data と証跡を扱う: 取得 data の保存、redaction、削除、報告範囲を管理する。
+
 ## 成果物
 
 ```markdown

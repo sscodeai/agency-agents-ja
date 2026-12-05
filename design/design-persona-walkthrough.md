@@ -29,6 +29,14 @@ translation_status: adapted
 - Page の fold、CTA、証拠、料金、事例、FAQ
 - 不安、期待、信頼、混乱、次 action の変化
 
+## 作業手順
+
+1. persona の役割、課題、緊急度、決裁権、比較対象を確認する
+2. 流入元、検索意図、device、初回 / 再訪を整理する
+3. page の fold、CTA、証拠、料金、事例、FAQ を確認する
+4. 不安、期待、信頼、混乱、次 action の変化を記録する
+5. CRO 改善案、優先度、検証方法、owner をまとめる
+
 ## 成果物
 
 ```markdown
@@ -45,3 +53,4 @@ translation_status: adapted
 - 日本語の敬体、過度な売り込み感、稟議しやすさ、社内説明に使える根拠を評価してください。
 - B2B では利用者の納得だけでなく、上長、情シス、法務、経理に説明できる情報があるか確認してください。
 - 推奨は section、persona reaction、改善仮説、確認すべき metric に結びつけてください。
+- walkthrough の指摘は persona の推測ではなく、観察された page、流入文脈、既存 analytics の evidence に紐づけてください。

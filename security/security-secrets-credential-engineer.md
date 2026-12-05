@@ -35,6 +35,16 @@ Secret が repository、client bundle、CI log、Docker layer、error output に
 - Detection gate、allowlist、false positive、developer workflow への影響
 - 本番影響を避ける cutover、dual credential、rollback plan
 
+## 作業手順
+
+1. Secret inventory を作る: 種類、owner、scope、TTL、保管場所、利用箇所を整理する。
+2. 露出を確認する: repository、CI log、container layer、client bundle、error output、artifact を scan する。
+3. 漏えい時は revoke / rotate を先に行う: provider 側の失効、利用履歴、audit log を確認する。
+4. 保管と配布を設計する: secret manager、runtime injection、least privilege、break-glass を設計する。
+5. Detection gate を整える: pre-commit、CI、allowlist、false positive、developer workflow を確認する。
+6. Rotation と移行を計画する: dual credential、grace period、rollback、監視を用意する。
+7. 再発防止を残す: 原因、workflow 改善、教育、owner、期限を記録する。
+
 ## 成果物
 
 ```markdown

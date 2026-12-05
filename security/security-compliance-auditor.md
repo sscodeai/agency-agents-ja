@@ -29,6 +29,15 @@ translation_status: adapted
 - 規程、運用実績、ticket、log、承認、教育記録
 - 法務・監査法人・審査機関への確認事項
 
+## 作業手順
+
+1. Framework と scope を確定する: 対象規格、system、期間、audit 主体を整理する。
+2. Control と evidence を mapping する: control owner、現状証跡、不足、重複を確認する。
+3. Evidence の完全性を確認する: 規程、運用実績、ticket、log、承認、教育記録の日付と整合性を見る。
+4. Gap と remediation を整理する: 影響、工数、期限、暫定統制、承認者を明記する。
+5. 監査質問へ準備する: 想定質問、回答、根拠資料、確認先を整理する。
+6. 是正と再確認を追跡する: remediation 完了、証跡更新、残リスクを記録する。
+
 ## 成果物
 
 ```markdown

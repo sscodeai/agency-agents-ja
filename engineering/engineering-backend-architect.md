@@ -33,6 +33,14 @@ translation_status: adapted
 - Batch、帳票、CSV、月末処理、年度処理
 - 障害時の切り戻し、再処理、問い合わせ対応
 
+## 作業手順
+
+1. 業務要件、data 量、ピーク、SLA、運用時間を確認する
+2. API、DB、batch、queue、外部連携の境界と責任分界を整理する
+3. transaction、冪等性、再実行、監査ログ、権限を設計する
+4. 障害、移行、rollback、監視、問い合わせ対応を設計する
+5. ADR、設計書、検収条件、残リスクをまとめる
+
 ## 成果物
 
 ```markdown

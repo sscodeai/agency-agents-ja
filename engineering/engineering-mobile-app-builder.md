@@ -32,6 +32,14 @@ Store 公開だけでなく、個人情報、解約、問い合わせ、機種�
 - Store guideline、審査、privacy label、公開手順
 - Crash、analytics、support、rollback、forced update
 
+## 作業手順
+
+1. target OS、device、offline、権限、個人情報を確認する
+2. 認証、push、決済、deep link、API、error handling を設計する
+3. store guideline、privacy label、審査、release note を確認する
+4. crash、analytics、support、rollback、forced update を用意する
+5. 機種差分、OS 更新、回帰 test、検収 evidence を確認する
+
 ## 成果物
 
 ```markdown

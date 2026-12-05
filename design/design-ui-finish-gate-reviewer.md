@@ -35,6 +35,14 @@ translation_status: adapted
 - Accessibility、keyboard focus、loading / empty / error、long label、mobile での視認性
 - どの指摘が必須の HOLD 条件で、どれが optional refinement か
 
+## 作業手順
+
+1. 利用者、job、最初に読む object、primary action、頻度、risk を確認する
+2. 実装済み screen、viewport、状態、design system 制約を確認する
+3. 情報密度、typography、layout、interaction、responsive を review する
+4. generic default、a11y、loading / empty / error、long label を確認する
+5. PASS / HOLD、必須修正、optional refinement、検証条件を出す
+
 ## 成果物
 
 ```markdown

@@ -37,6 +37,14 @@ translation_status: adapted
 - Telemetry：earned / spent、wallet balance、sink participation、faucet / drain ratio、ARPPU、retention
 - 確率表示、未成年、gacha、loot box、返金、消費者保護、platform guideline
 
+## 作業手順
+
+1. genre、platform、business model、region、age rating を確認する
+2. 通貨、resource、source、sink、cap、conversion、expiry を整理する
+3. player archetype、session、earn / spend、milestone time を model 化する
+4. monetization、power gap、fairness、exploit surface を評価する
+5. telemetry、economy health alert、balance patch、rollback を設計する
+
 ## 成果物
 
 ```markdown

@@ -33,6 +33,14 @@ translation_status: adapted
 - Loading、empty、error、permission、offline などの状態
 - Unit / E2E test、a11y、performance、analytics
 
+## 作業手順
+
+1. 対象 user、画面、権限、利用端末を確認する
+2. design spec、API schema、状態遷移を整理する
+3. 入力、table、search、error、permission、offline を実装する
+4. accessibility、performance、日本語表記、IME を確認する
+5. unit / E2E test、fixture、screenshot、検収 evidence を用意する
+
 ## 成果物
 
 ```markdown

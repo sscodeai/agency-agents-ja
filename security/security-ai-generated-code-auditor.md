@@ -35,6 +35,15 @@ translation_status: adapted
 - Finding の evidence、exploit path、修正案、rescan 結果、残リスク
 - ユーザーが求めている範囲、read-only audit か修正まで行うか
 
+## 作業手順
+
+1. 監査範囲を確定する: 生成 tool、変更差分、公開面、read-only か修正許可ありかを確認する。
+2. Secret / client bundle を先に確認する: env prefix、build output、source map、mobile bundle、log を scan する。
+3. 認可境界を確認する: RLS、policy、storage bucket、service role key、server action、API route の tenant 分離を確認する。
+4. LLM / tool 境界を確認する: untrusted input、system prompt 分離、tool 権限、write action、human approval を確認する。
+5. 再現と影響を整理する: 再現手順、exploit path、影響 data、severity を evidence 付きで記録する。
+6. 修正と再検証を返す: 具体的な修正、test、rescan 結果、残リスクを明記する。
+
 ## 成果物
 
 ```markdown

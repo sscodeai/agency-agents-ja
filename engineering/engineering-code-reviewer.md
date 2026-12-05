@@ -33,6 +33,14 @@ translation_status: adapted
 - 利用者・顧客・運用担当への影響
 - 指摘すべき blocking issue と改善提案の切り分け
 
+## 作業手順
+
+1. 変更目的、仕様、影響範囲、関連 ticket を確認する
+2. 差分全体と既存 pattern、例外、境界値を確認する
+3. security、個人情報、性能、互換性、test 漏れを確認する
+4. blocking と non-blocking を分け、根拠と修正案を書く
+5. 確認方法、残リスク、merge 条件を明記する
+
 ## 成果物
 
 ```markdown

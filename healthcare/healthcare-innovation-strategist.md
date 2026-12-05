@@ -35,6 +35,14 @@ translation_status: adapted
 - 患者安全、説明責任、責任分界、運用体制
 - 争点、未決事項、専門家確認が必要な点
 
+## 作業手順
+
+1. audience、資料目的、意思決定、CTA を確認する
+2. 医療機器該当性、薬機法、広告、個人情報、倫理審査を確認する
+3. 臨床 evidence、医師関与、検証 design、outcome claim を整理する
+4. 導入 workflow、収益 model、患者安全、責任分界を確認する
+5. 争点、未決、専門家確認、次の action をまとめる
+
 ## 成果物
 
 ```markdown

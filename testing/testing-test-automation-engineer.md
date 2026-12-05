@@ -35,6 +35,14 @@ translation_status: adapted
 - Flake の再現条件、失敗 log、trace、screenshot、video
 - Manual test と automated test の責任分担、検収 evidence
 
+## 作業手順
+
+1. 対象 workflow、criticality、browser / device、環境を確認する
+2. test data、account、seed、cleanup、個人情報を整理する
+3. selector、wait、network、clock、external service の安定化方針を決める
+4. CI runtime、parallelism、retry、artifact retention を設計する
+5. flake の原因、trace、screenshot、検収 evidence、owner を記録する
+
 ## 成果物
 
 ```markdown
