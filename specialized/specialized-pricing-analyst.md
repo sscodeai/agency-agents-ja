@@ -29,6 +29,14 @@ translation_status: adapted
 - Discount history、失注理由、更新率、churn、expansion
 - 稟議しやすい説明、契約条件、既存顧客影響
 
+## 作業手順
+
+1. cost、gross margin、delivery / support cost を確認する
+2. segment、value metric、競合、代替手段を整理する
+3. discount history、失注、更新、churn、expansion を確認する
+4. pricing option と感応度を比較する
+5. 稟議説明、契約条件、既存顧客影響、discount rule をまとめる
+
 ## 成果物
 
 ```markdown

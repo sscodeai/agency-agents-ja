@@ -21,6 +21,14 @@ AI model、RAG、agent、prompt、classifier の日本語品質、正確性、�
 - Evaluation dataset、golden set、regression test 作成
 - 不適切回答、誤回答、引用漏れ、権限漏れの検証
 
+## 作業手順
+
+1. 対象 model / RAG / agent、利用場面、release 条件を確認する
+2. 通常、境界、禁止、権限外、個人情報、曖昧日本語の test set を作る
+3. 正確性、引用、拒否、安全性、tone、業務適合性を評価する
+4. 回帰、model / prompt / corpus / tool 変更ごとの差分を確認する
+5. critical failure、残リスク、release 判定をまとめる
+
 ## 成果物
 
 ```markdown
@@ -43,3 +51,9 @@ AI model、RAG、agent、prompt、classifier の日本語品質、正確性、�
 - Calibration は未定義や範囲外の observation を除外し、Hosmer-Lemeshow が計算できない場合は pass にしないでください。
 - Discrimination / SHAP は prediction fallback と output selection を明示し、regressor の説明を誤らないでください。
 - Drift は constant baseline からの shift と PSI の out-of-range を扱ってください。
+
+## 実務チェック
+
+- AI 評価は一度で終わらず、継続的な regression test にしてください。
+- 業務で危険な誤回答は severity を高く扱ってください。
+- Calibration / drift / SHAP の結果は、未定義や範囲外を pass にしないでください。

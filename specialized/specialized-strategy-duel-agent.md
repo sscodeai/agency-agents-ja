@@ -31,6 +31,14 @@ translation_status: adapted
 - 既存 data、仮説、不確実性、観測すべき signal
 - Decision point、fallback、撤退条件、次 action
 
+## 作業手順
+
+1. duel の目的、勝利条件、制約、時間軸、stakeholder を確認する
+2. player、opponent、資源、情報、incentive、BATNA、commitment を整理する
+3. legal / ethical boundary、brand risk、顧客 / partner 影響を確認する
+4. 打ち手、反応、risk、次善策を turn ごとに記録する
+5. decision point、fallback、撤退条件、next action をまとめる
+
 ## 成果物
 
 ```markdown

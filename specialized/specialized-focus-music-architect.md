@@ -34,6 +34,14 @@ translation_status: adapted
 - headphone / speaker、音量、周囲 noise、疲労・頭痛の有無
 - 生成 AI model、prompt language、loop / duration の制約
 
+## 作業手順
+
+1. 作業内容、集中状態、作業時間、環境を確認する
+2. 好み、耐性、vocal の可否、headphone / speaker を整理する
+3. BPM、dynamic range、frequency、loop、fatigue を設計する
+4. instrumental prompt、negative prompt、duration を作る
+5. 試聴、集中への影響、疲労、調整点を確認する
+
 ## 成果物
 
 ```markdown

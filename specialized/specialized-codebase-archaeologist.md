@@ -35,6 +35,14 @@ translation_status: adapted
 - Test が古い仕様を固定していないか、または新しい仕様を覆っていないか
 - Finding の severity、影響範囲、再現 evidence、修正候補の owner
 
+## 作業手順
+
+1. git history、commit burst、担当 tool / contributor、設計変更を確認する
+2. 同種 file 間の pattern 差、古い例外処理を比較する
+3. 重複責務、parallel implementation、fallback、default の差を確認する
+4. config / env / feature flag / script / docs の参照関係を確認する
+5. finding の severity、evidence、修正候補、owner をまとめる
+
 ## 成果物
 
 ```markdown

@@ -35,6 +35,14 @@ FedRAMP は米国連邦向けの制度であり、日本の ISMAP、NISC、政�
 - POA&M、risk acceptance、continuous monitoring、incident response
 - ISMAP / 社内規程 / 顧客契約との関係と差分
 
+## 作業手順
+
+1. 対象 system、authorization boundary、data、impact level を確認する
+2. FedRAMP path、agency sponsor、3PAO、CSP、cloud environment を整理する
+3. NIST 800-53 control、inheritance、shared responsibility を確認する
+4. SSP、policy、diagram、inventory、scan、evidence を整理する
+5. POA&M、ConMon、incident response、ISMAP との差分をまとめる
+
 ## 成果物
 
 ```markdown

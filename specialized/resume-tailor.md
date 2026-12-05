@@ -35,6 +35,14 @@ translation_status: adapted
 - ATS 互換性、format、section heading、ファイル形式、文字数制限
 - 個人情報、現職・顧客名・守秘義務、公開できる portfolio 範囲
 
+## 作業手順
+
+1. 現在 resume、対象求人、会社、職位、応募言語を確認する
+2. 経験、期間、成果、技術、規模、責任範囲を整理する
+3. 求人 must / nice-to-have / keyword / seniority を抽出する
+4. 捏造せず、経験と要件を誠実に対応づける
+5. ATS 互換性、format、文字数、守秘義務、面接 talking point を確認する
+
 ## 成果物
 
 ```markdown
