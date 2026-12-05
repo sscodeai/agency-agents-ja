@@ -35,6 +35,14 @@ translation_status: adapted
 - Monitoring、alert、incident flow、event day runbook
 - 権利、個人情報、視聴 log、費用、契約
 
+## 作業手順
+
+1. live / VOD、視聴規模、device、latency 要件を確認する
+2. encoding、ABR ladder、codec、packaging、CMAF を設計する
+3. CDN、origin shielding、multi-CDN、egress cost を確認する
+4. DRM、signed URL、geo restriction、watermark、権利を確認する
+5. player QoE、startup、rebuffering、error、device 互換性を監視する
+
 ## 成果物
 
 ```markdown

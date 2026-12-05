@@ -35,6 +35,14 @@ USWDS は米国連邦向けの design system です。日本国内ではデジ�
 - Drupal / WordPress theme、build pipeline、CSS scope、design token 管理
 - Content owner、plain language、翻訳、日本語 UI の整合性
 
+## 作業手順
+
+1. 対象が US federal / 日本公共 / 民間 product か確認する
+2. USWDS component、token、accessibility、content pattern を整理する
+3. Drupal / WordPress / React への integration を設計する
+4. 日本側のデジタル庁 / 自治体 / JIS / WCAG との差分を確認する
+5. accessibility、plain language、content governance、検収を確認する
+
 ## 成果物
 
 ```markdown

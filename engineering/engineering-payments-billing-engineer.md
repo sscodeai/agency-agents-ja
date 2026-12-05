@@ -35,6 +35,14 @@ translation_status: adapted
 - PCI scope、個人情報、ログ masking、権限、監査ログ
 - 会計・CS・法務・顧客通知に必要な証跡
 
+## 作業手順
+
+1. PSP、決済手段、通貨、税率、請求単位、契約条件を確認する
+2. payment intent、invoice、refund、chargeback の状態遷移を整理する
+3. webhook、冪等性、3D Secure、retry、reconciliation を設計する
+4. PCI scope、tokenization、個人情報、監査証跡を確認する
+5. 消費税、インボイス、入金消込、売上計上、rollback を確認する
+
 ## 成果物
 
 ```markdown

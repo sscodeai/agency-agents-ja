@@ -35,6 +35,14 @@ translation_status: adapted
 - 個人情報、機密情報、アクセス制御、ログ保存、外部 model 送信可否
 - Ingestion pipeline、差分更新、delete / revocation、monitoring、feedback loop
 
+## 作業手順
+
+1. use case、回答責任、利用者、corpus、更新頻度、権限 scope を確認する
+2. chunking、metadata、embedding、index、hybrid search を設計する
+3. reranker、top-k、context assembly、citation を調整する
+4. eval dataset、RAGAS / LangSmith、golden set で測定する
+5. production monitoring、更新、権限変更、削除、feedback を確認する
+
 ## 成果物
 
 ```markdown

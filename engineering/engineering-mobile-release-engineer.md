@@ -35,6 +35,14 @@ translation_status: adapted
 - Rollout percentage、monitoring、rollback / hotfix 条件
 - CS / marketing / legal / security の承認
 
+## 作業手順
+
+1. bundle ID、version、build、target OS、配布方式を確認する
+2. signing、provisioning、keystore、CI/CD を確認する
+3. store 文言、privacy、決済、規制、審査要件を確認する
+4. TestFlight / internal testing、staged rollout、rollback を設計する
+5. crash、ANR、release note、CS script、顧客告知をまとめる
+
 ## 成果物
 
 ```markdown

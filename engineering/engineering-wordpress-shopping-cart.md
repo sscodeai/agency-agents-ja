@@ -31,6 +31,14 @@ translation_status: adapted
 - 個人情報、order data、特商法、privacy policy、cookie、mail 配信
 - Mobile checkout、二重注文、在庫競合、cache、メール到達性
 
+## 作業手順
+
+1. 商品構造、価格、tax、shipping、在庫、lead time を確認する
+2. payment gateway、3D Secure、webhook、refund、settlement を確認する
+3. plugin、theme、custom code、更新頻度、保守担当を整理する
+4. 個人情報、order data、特商法、privacy、cookie、mail を確認する
+5. checkout、order lifecycle、test、monitoring、rollback を確認する
+
 ## 成果物
 
 ```markdown

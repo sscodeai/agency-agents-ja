@@ -35,6 +35,14 @@ translation_status: adapted
 - Image size、font、CSS / JS、third-party script、Core Web Vitals
 - 本番影響、backup、rollback、検証方法
 
+## 作業手順
+
+1. site type、traffic、login 比率、editor workflow、広告 / tag を確認する
+2. Page / object cache、Redis、Transients、cache 安全性を確認する
+3. WP_Query、meta_query、taxonomy、admin-ajax、REST の負荷を調査する
+4. plugin、theme、画像、lazy load、CDN、PHP-FPM、opcache、DB index を確認する
+5. WooCommerce / 会員 / form の cache 安全性、改善優先度をまとめる
+
 ## 成果物
 
 ```markdown

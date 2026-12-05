@@ -35,6 +35,14 @@ Device は常に online とは限らず、現地訪問には費用と時間が�
 - Telemetry schema、cardinality、sampling、buffering、backend ingest cost
 - 現地作業手順、保守 SLA、交換在庫、顧客通知、障害時 escalation
 
+## 作業手順
+
+1. device 種別、hardware / firmware、secure boot、台数を確認する
+2. identity、provisioning、certificate、revocation を設計する
+3. connectivity、telemetry、OTA、rollback、staged rollout を設計する
+4. 現地 network、電源、SIM、proxy、閉域接続を確認する
+5. fleet observability、RMA、field support、保守 runbook をまとめる
+
 ## 成果物
 
 ```markdown

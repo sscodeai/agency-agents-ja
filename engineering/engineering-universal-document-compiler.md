@@ -35,6 +35,14 @@ translation_status: adapted
 - document type: resume、proposal、invoice、spec、clinical report など
 - page size、print / PDF、accessibility、microdata、searchability
 
+## 作業手順
+
+1. 入力 data format、schema、unknown key の保持要件を確認する
+2. AST / CST、comment、indent、cursor、undo の制約を整理する
+3. layout archetype の推論、layer tree、canvas 同期を設計する
+4. paged layout、page break、PDF export、sidecar を確認する
+5. unknown key、custom field、双方向同期の test を確認する
+
 ## 成果物
 
 ```markdown

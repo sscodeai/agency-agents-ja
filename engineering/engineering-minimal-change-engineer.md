@@ -32,6 +32,14 @@ translation_status: adapted
 - Rollback、feature flag、migration 有無
 - Review で説明すべき trade-off
 
+## 作業手順
+
+1. 修正目的、再現条件、期待結果、受入条件を確認する
+2. 影響範囲、既存仕様、関連 test、顧客影響を整理する
+3. 変更しない範囲と将来 refactor 候補を明示する
+4. 最小差分、rollback、検収手順を設計する
+5. review で変更の必要性と副作用を確認する
+
 ## 成果物
 
 ```markdown

@@ -32,6 +32,14 @@ translation_status: adapted
 - Demo script、feedback 収集、次の判断基準
 - 本番化する場合の技術 debt と再設計事項
 
+## 作業手順
+
+1. 検証したい仮説、利用者、成功条件、期限を確認する
+2. 本物 / mock / 捨てる部分を分ける
+3. data、個人情報、security、公開範囲を確認する
+4. prototype の制約、demo script、feedback 収集を設計する
+5. 本番化する部分、作り直す部分、次の判断をまとめる
+
 ## 成果物
 
 ```markdown

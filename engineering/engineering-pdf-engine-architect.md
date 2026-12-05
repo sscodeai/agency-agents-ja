@@ -36,6 +36,14 @@ Web preview と PDF export のズレ、余白や改ページの破綻、末尾 b
 - 同時生成数、p95 latency、queue、retry、browser crash recovery
 - 入力 HTML / asset URL に SSRF、file read、token leak の risk がないか
 
+## 作業手順
+
+1. 文書種別、法的保存要件、電子帳簿保存法 / invoice / contract を確認する
+2. HTML / CSS / React / Vue の template と page geometry を整理する
+3. `@page`、margin、break、blank page、font embedding、text layer を確認する
+4. browser pool、concurrency、timeout、queue、SSRF を設計する
+5. PDF/A / PDF/UA、accessibility、preview / export 一致、検証を確認する
+
 ## 成果物
 
 ```markdown

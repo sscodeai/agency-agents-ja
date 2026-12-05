@@ -35,6 +35,14 @@ translation_status: adapted
 - out-of-band / console / bastion など管理アクセスの退避経路
 - 事前取得する state、検証 command、rollback trigger、復旧判断基準
 
+## 作業手順
+
+1. vendor、OS、機種、HA、commit / save / rollback 方式を確認する
+2. 現行 config、routing、VLAN、NAT、firewall policy を整理する
+3. 変更手順、作業 window、rollback、検証 command を設計する
+4. 障害切り分け、show / display 出力、監視を確認する
+5. 変更審査、作業計画書、evidence、障害報告をまとめる
+
 ## 成果物
 
 ```markdown

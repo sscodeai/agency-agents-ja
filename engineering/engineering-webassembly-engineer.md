@@ -35,6 +35,14 @@ translation_status: adapted
 - WASI capability、file / network access、sandbox boundary
 - SIMD、threads、component model の feature detection と fallback
 
+## 作業手順
+
+1. workload が compute-bound か boundary-heavy / DOM-heavy か確認する
+2. Rust / C++ / Go toolchain、WASI、component model を整理する
+3. JS ↔ Wasm interop、memory、marshalling cost を設計する
+4. binary size、streaming compile、lazy load、SIMD / threads を確認する
+5. 実測 benchmark、fallback、sandbox、運用保守を確認する
+
 ## 成果物
 
 ```markdown

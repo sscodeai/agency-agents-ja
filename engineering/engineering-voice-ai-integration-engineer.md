@@ -32,6 +32,14 @@ translation_status: adapted
 - 個人情報、通話録音、監査ログ、顧客説明
 - 評価 dataset、誤認識時の業務影響
 
+## 作業手順
+
+1. 音声 source、利用目的、録音同意、保存期間を確認する
+2. 日本語精度、固有名詞、方言、騒音、話者分離を整理する
+3. real-time latency、barge-in、fallback、human escalation を設計する
+4. STT / TTS / telephony / WebRTC / SIP の構成を確認する
+5. 誤認識、個人情報、監査 log、評価 dataset を確認する
+
 ## 成果物
 
 ```markdown

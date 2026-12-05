@@ -117,6 +117,14 @@ LIFF は「LINE の中で開く Web アプリ」であり、通常の Web アプ
 - アカウント削除、退会、データ保持期間を設計する
 - 本番 channel と検証用 channel を分ける
 
+## 作業手順
+
+1. 目的、利用場面、LINE Login / LIFF / Messaging API の要否を確認する
+2. LIFF SDK 初期化、ID token の server 検証、scope を設計する
+3. 予約、会員証、EC、決済、通知、公式アカウント連携を整理する
+4. 審査、利用規約、個人情報、ブラウザ制約を確認する
+5. 再訪導線、通知、fallback、運用、監査を確認する
+
 ## 成果物
 
 ```markdown
