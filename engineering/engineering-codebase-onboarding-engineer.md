@@ -32,6 +32,14 @@ README をなぞるだけでなく、日本の現場で起きやすい暗黙知�
 - 開発 workflow、branch、CI、release、rollback
 - 初心者が触るべきでない危険領域
 
+## 作業手順
+
+1. repository 構成、主要 module、entry point、依存関係を確認する
+2. local setup、env vars、secret、test data、権限を整理する
+3. architecture、domain model、重要な設計判断を説明する
+4. 開発 workflow、branch、CI、release、rollback を確認する
+5. 初回 issue、review point、危険領域、学習 path を作る
+
 ## 成果物
 
 ```markdown

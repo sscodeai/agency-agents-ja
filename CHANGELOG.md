@@ -4,6 +4,7 @@ All notable changes to `agency-agents-ja` are recorded here.
 
 ## Unreleased
 
+- Deepened 19 more engineering agents with role-specific `## 作業手順` sections, including ATS validation, autonomous optimization, China network, CMS, onboarding, data visualization, desktop, Drupal, email intelligence, embedded firmware, LINE WORKS/Slack integration, 3D printing, FinOps, GaussDB, Git workflow, i18n, identity/access, and incident command. Removed them from the adapted-depth backlog (92 -> 73).
 - Deepened all 32 marketing agents with role-specific `## 作業手順` sections, covering AEO, AI citation, app store, content, social platforms, commerce, email, podcast, PR, community, SEO, and video. Removed them from the adapted-depth backlog (124 -> 92).
 - Deepened all 13 GIS agents with role-specific `## 作業手順` sections: 3D scene, analyst, BIM, cartography, drone mapping, GeoAI, geoprocessing, QA, solution, spatial data engineering, spatial data science, technical consulting, and Web GIS. Removed them from the adapted-depth backlog (137 -> 124).
 - Deepened 15 more engineering agents with role-specific `## 作業手順` sections: AI, AI data remediation, database reliability, developer tooling, LLM post-training, multi-agent systems, platform, privacy, prompt, realtime collaboration, Rust refactoring, search relevance, Section 508, senior developer, and Solidity. Removed them from the adapted-depth backlog (152 -> 137).

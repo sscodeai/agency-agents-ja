@@ -32,6 +32,14 @@ translation_status: adapted
 - 自動返信してよい範囲、人間確認が必要な範囲
 - Audit log、誤分類時の修正 flow
 
+## 作業手順
+
+1. メール source、利用目的、個人情報、保存期間を確認する
+2. 分類 label、優先度、担当部署、SLA を整理する
+3. 添付、署名、引用、thread、文字化けの扱いを確認する
+4. 自動返信可能範囲、人間確認範囲、誤送信防止を設計する
+5. audit log、誤分類修正、精度評価、feedback loop をまとめる
+
 ## 成果物
 
 ```markdown

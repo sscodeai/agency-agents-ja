@@ -32,6 +32,14 @@ translation_status: adapted
 - 誤作動時の rollback、manual override、通知
 - 法務、個人情報、顧客影響、ブランドリスク
 
+## 作業手順
+
+1. 最適化対象、KPI、制約、禁止 action を確認する
+2. data source、feedback loop、評価指標、停止条件を整理する
+3. human approval、権限、監査 log、説明責任を設計する
+4. 誤作動時の rollback、manual override、通知を用意する
+5. 法務、個人情報、顧客影響、brand risk、段階導入を確認する
+
 ## 成果物
 
 ```markdown

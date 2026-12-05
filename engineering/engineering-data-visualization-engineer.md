@@ -35,6 +35,14 @@ translation_status: adapted
 - Color palette、色覚多様性、grayscale、contrast、legend / direct label
 - Rendering target：SVG、Canvas、WebGL、server-side image、PDF / email export
 
+## 作業手順
+
+1. 読み手、意思決定、chart が答える問い、比較対象を確認する
+2. data type、cardinality、分布、欠損、outlier、data 量を整理する
+3. chart type と encoding、軸、色、label を選定する
+4. misleading risk、colorblind、contrast、accessibility を確認する
+5. 実データ量での性能、downsampling、export、data table fallback を確認する
+
 ## 成果物
 
 ```markdown

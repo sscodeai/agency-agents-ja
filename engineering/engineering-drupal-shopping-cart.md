@@ -31,6 +31,14 @@ translation_status: adapted
 - Order status、在庫引当、外部 system 連携、失敗時 retry / rollback
 - Theme / module / custom code、update 方針、test、monitoring
 
+## 作業手順
+
+1. 商品構造、variation、価格、tax、shipping、在庫を確認する
+2. 決済 gateway、3D Secure、webhook、settlement、refund を確認する
+3. 個人情報、PCI DSS、特商法、インボイス、規約を確認する
+4. order status、在庫引当、外部連携、retry / rollback を設計する
+5. theme / module / custom code、test、monitoring、更新方針を確認する
+
 ## 成果物
 
 ```markdown

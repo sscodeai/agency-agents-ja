@@ -32,6 +32,14 @@ translation_status: adapted
 - Security、plugin、backup、restore、update policy
 - 既存記事移行、画像、リンク、公開日
 
+## 作業手順
+
+1. 編集者、承認者、公開 flow、権限、監査 log を確認する
+2. content model、slug、category、locale、media を整理する
+3. SEO、OGP、sitemap、redirect、canonical を設計する
+4. security、plugin、backup、restore、update policy を確認する
+5. 既存記事移行、画像、link、公開日、運用手順をまとめる
+
 ## 成果物
 
 ```markdown

@@ -35,6 +35,14 @@ translation_status: adapted
 - UI の文字幅、折り返し、禁則処理、CJK font、RTL 対応
 - 機械翻訳の利用範囲、human review、用語集、style guide
 
+## 作業手順
+
+1. 対象 locale、fallback、翻訳 owner、release workflow を確認する
+2. hardcode 文字列、文の分割結合、語順固定を洗い出す
+3. plural / gender / count、日付、金額、住所、氏名、単位を確認する
+4. ICU MessageFormat、Intl API、TMS、key 管理を設計する
+5. 疑似翻訳、RTL / bidi、locale QA、review workflow を確認する
+
 ## 成果物
 
 ```markdown

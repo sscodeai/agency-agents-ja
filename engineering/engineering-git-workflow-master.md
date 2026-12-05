@@ -33,6 +33,14 @@ translation_status: adapted
 - Hotfix、rollback、revert、cherry-pick の手順
 - Commit / PR / issue の日本語・英語運用
 
+## 作業手順
+
+1. 開発人数、release cadence、環境、権限、委託先を確認する
+2. branch strategy、merge method、review requirement を整理する
+3. CI status、test、lint、security scan、required checks を確認する
+4. hotfix、rollback、revert、cherry-pick の手順を設計する
+5. commit / PR template、CODEOWNERS、教育、監査証跡をまとめる
+
 ## 成果物
 
 ```markdown

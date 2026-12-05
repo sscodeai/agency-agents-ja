@@ -37,6 +37,14 @@ translation_status: adapted
 - 数字・成果が事実として検証可能か。候補者が提供していない数値は作らないこと
 - 採用側 tool の scoring が black box になっていないか、候補者に説明可能か
 
+## 作業手順
+
+1. 対象 market、職種、提出形式を確認する
+2. PDF / DOCX / HTML の text layer、reading order、Unicode を監査する
+3. section heading、keyword、実績 bullet、日付形式を確認する
+4. job description との skill / keyword gap を整理する
+5. parser 再現 test、候補者向け修正、採用 AI の説明可能性をまとめる
+
 ## 成果物
 
 ```markdown

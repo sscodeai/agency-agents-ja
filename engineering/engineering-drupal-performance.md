@@ -35,6 +35,14 @@ translation_status: adapted
 - CDN / reverse proxy、画像変換、asset aggregation、browser cache
 - 本番 data、個人情報、管理画面、会員画面を cache してよい範囲
 
+## 作業手順
+
+1. traffic、匿名 / login 比率、編集頻度、権限 model を確認する
+2. cache tags、contexts、max-age、Page / Dynamic Page Cache を確認する
+3. Views / Entity Query / custom module の N+1 と負荷を調査する
+4. CDN、画像、CSS / JS、PHP-FPM、opcache、Redis、DB index を確認する
+5. 繁忙期、編集 workflow、保守 window、改善優先度をまとめる
+
 ## 成果物
 
 ```markdown

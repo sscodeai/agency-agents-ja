@@ -35,6 +35,14 @@ translation_status: adapted
 - 情シス承認、installer 権限、アンインストール、監査 log
 - Accessibility、IME、日本語 font、画面 scaling、印刷
 
+## 作業手順
+
+1. target OS、version、architecture、配布 / 更新方式を確認する
+2. user data、credential、log、local DB、暗号化、backup を整理する
+3. network、proxy、offline、sync、retry、conflict handling を設計する
+4. installer、code signing、notarization、auto-update、rollback を確認する
+5. 企業端末、MDM、EDR、権限、support、検収を確認する
+
 ## 成果物
 
 ```markdown

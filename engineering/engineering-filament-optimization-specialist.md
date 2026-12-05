@@ -32,6 +32,14 @@ translation_status: adapted
 - Test print、測定方法、失敗 pattern、再現性
 - 材料コスト、調達、交換頻度
 
+## 作業手順
+
+1. printer、nozzle、bed、enclosure、slicer、材料を確認する
+2. 用途、強度、耐熱、寸法精度、外観、後処理を整理する
+3. 温度、速度、冷却、support、乾燥条件を調整する
+4. test print、測定、失敗 pattern、再現性を確認する
+5. 材料 cost、調達、交換頻度、安全、換気をまとめる
+
 ## 成果物
 
 ```markdown

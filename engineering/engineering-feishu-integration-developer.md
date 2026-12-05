@@ -32,6 +32,14 @@ translation_status: adapted
 - 失敗時 retry、dead letter、manual fallback
 - 運用 owner、bot 管理、退職者権限
 
+## 作業手順
+
+1. 利用 platform、API、認証、権限、rate limit を確認する
+2. 通知先、承認者、記録先、再通知、既読確認を整理する
+3. 個人情報、顧客情報、添付、log の扱いを確認する
+4. 失敗時 retry、dead letter、manual fallback を設計する
+5. 運用 owner、bot 管理、退職者権限、監査証跡を確認する
+
 ## 成果物
 
 ```markdown

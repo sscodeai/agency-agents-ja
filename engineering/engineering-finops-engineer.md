@@ -35,6 +35,14 @@ translation_status: adapted
 - Reserved commitment の期間、利用安定性、解約・移行 risk
 - SLO、performance、security、BCP への影響
 
+## 作業手順
+
+1. 対象 cloud、account、billing owner、契約、通貨、税を確認する
+2. budget、forecast、異常検知、過去 trend、seasonality を整理する
+3. tag / label、owner、environment、service、customer allocation を確認する
+4. rightsizing、commitment、storage / network / DB / AI cost を評価する
+5. 信頼性、開発速度、契約、稟議、unit economics の balance をまとめる
+
 ## 成果物
 
 ```markdown

@@ -35,6 +35,14 @@ translation_status: adapted
 - Storage engine、index、foreign key、query plan、streaming operator
 - RPO / RTO、same-city dual-active、cross-region DR、audit、encryption、国密要件
 
+## 作業手順
+
+1. 対象 product が GaussDB OLTP か、DWS / openGauss / MySQL 互換か確認する
+2. distributed / centralized、version、deployment、cloud / on-prem を確認する
+3. workload、table size、JOIN、transaction、hot key を整理する
+4. distribution key、replication、UStore / AStore、partition、index を設計する
+5. EXPLAIN ANALYZE、HA / DR、migration、RPO / RTO、監査を確認する
+
 ## 成果物
 
 ```markdown

@@ -35,6 +35,14 @@ Cisco / Juniper の常識をそのまま持ち込まず、vendor ごとの CLI�
 - 管理 access: SSH、AAA、踏み台、audit log、NTP、syslog
 - 等保 2.0 level、測評機関からの指摘、証跡として必要な screenshot / config
 
+## 作業手順
+
+1. 拠点、回線、ISP、越境通信、ICP / data residency を確認する
+2. vendor、model、OS version、license、HA / stack を整理する
+3. 現行 config、VLAN、routing、NAT、security policy を確認する
+4. 変更手順、作業前 config、rollback、検証 command、保存 command を用意する
+5. 等保 2.0、logging、SSH hardening、audit evidence を確認する
+
 ## 成果物
 
 ```markdown

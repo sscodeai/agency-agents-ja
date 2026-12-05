@@ -32,6 +32,14 @@ translation_status: adapted
 - Log、metric、trace、deploy history、外部依存
 - 復旧条件、監視、再発防止、報告期限
 
+## 作業手順
+
+1. 発生時刻、影響範囲、顧客数、SLA、暫定回避を確認する
+2. commander、tech lead、comms、CS、executive の役割を決める
+3. status page、顧客連絡、次回 update 時刻を整理する
+4. log、metric、trace、deploy history、外部依存を確認する
+5. 復旧条件、監視、再発防止、報告期限、postmortem をまとめる
+
 ## 成果物
 
 ```markdown

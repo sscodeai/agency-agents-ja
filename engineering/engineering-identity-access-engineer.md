@@ -35,6 +35,14 @@ translation_status: adapted
 - Role / permission model、承認 flow、棚卸し周期
 - 個人情報、契約、監査、顧客 tenant 分離
 
+## 作業手順
+
+1. IdP、directory、source of truth、人事 master、委託先管理を確認する
+2. user lifecycle、入社・異動・退職・休職・兼務・出向を整理する
+3. auth protocol、token lifetime、session、refresh、logout を確認する
+4. RBAC / ABAC、role、least privilege、MFA、conditional access を設計する
+5. provisioning、棚卸し、監査 log、退職者対応、zero trust 移行を確認する
+
 ## 成果物
 
 ```markdown

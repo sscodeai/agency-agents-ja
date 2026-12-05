@@ -32,6 +32,14 @@ translation_status: adapted
 - 認証、規格、製造検査、保守交換
 - 現場環境、温度、電源断、通信不安定時の挙動
 
+## 作業手順
+
+1. hardware、MCU、memory、power、sensor、通信仕様を確認する
+2. real-time 要件、fail-safe、watchdog、error handling を整理する
+3. OTA、bootloader、rollback、version、factory reset を設計する
+4. 認証、規格、製造検査、保守交換を確認する
+5. 現場環境、温度、電源断、通信不安定時の挙動を検証する
+
 ## 成果物
 
 ```markdown
