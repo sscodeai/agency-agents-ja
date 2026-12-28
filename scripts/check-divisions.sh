@@ -77,6 +77,17 @@ agent_dirs_array() {
     | sort -u
 }
 
+# install.sh derives AGENT_DIRS from divisions.json via ALL_DIVISIONS. Treat
+# that pattern as canonical instead of parsing shell code as division names.
+install_agent_dirs() {
+  if grep -qF 'AGENT_DIRS=("${ALL_DIVISIONS[@]}" strategy)' scripts/install.sh \
+    && grep -qF 'divisions.json' scripts/install.sh; then
+    canonical
+  else
+    agent_dirs_array scripts/install.sh
+  fi
+}
+
 validate_dirs_string() {
   sed -n 's/^AGENT_DIRS="\([^"]*\)".*/\1/p' "$1" \
     | tr ' ' '\n' \
@@ -101,7 +112,7 @@ compare() {
 
 compare "the source agent directories on disk" "$(actual_dirs)"
 compare "scripts/convert.sh AGENT_DIRS" "$(agent_dirs_array scripts/convert.sh)"
-compare "scripts/install.sh AGENT_DIRS" "$(agent_dirs_array scripts/install.sh)"
+compare "scripts/install.sh AGENT_DIRS" "$(install_agent_dirs)"
 compare "scripts/lint-agents.sh AGENT_DIRS" "$(agent_dirs_array scripts/lint-agents.sh)"
 compare "scripts/validate.sh AGENT_DIRS" "$(validate_dirs_string scripts/validate.sh)"
 
