@@ -28,6 +28,8 @@
 #   hermes       — Hermes lazy-router plugin (one plugin + on-disk agent index)
 #   vibe         — Mistral Vibe agent TOML + prompt files (~/.vibe/agents/*.toml + ~/.vibe/prompts/*.md)
 #   dsh          — DeepSeek Harness skill files (~/.dsh/skills/<name>/SKILL.md · .dsh/skills/<name>/SKILL.md)
+#   trae         — Trae skill files (~/.trae/skills/<name>/SKILL.md · .trae/skills/<name>/SKILL.md)
+#   mcode        — MiniMax Code skill files (~/.minimax/skills/<name>/SKILL.md · .minimax/skills/<name>/SKILL.md)
 #   all          — All tools (default)
 #
 # Output is written to integrations/<tool>/ relative to the repo root.
@@ -229,6 +231,60 @@ convert_dsh() {
   # scans ~/.dsh/skills/ (user) and <project>/.dsh/skills/ (project); skills
   # there are user- and model-invocable, so an agent activates as
   # /agency-<slug> or by name in conversation.
+  cat > "$outfile" <<HEREDOC
+---
+name: $(yaml_quote "$slug")
+description: $(yaml_quote "$description")
+---
+${body}
+HEREDOC
+}
+
+convert_trae() {
+  local file="$1"
+  local name description slug outdir outfile body
+
+  name="$(get_field "name" "$file")"
+  description="$(get_field "description" "$file")"
+  slug="agency-$(agent_file_slug "$file")"
+  body="$(get_body "$file")"
+
+  outdir="$OUT_DIR/trae/$slug"
+  outfile="$outdir/SKILL.md"
+  mkdir -p "$outdir"
+
+  # Trae skill format: the Agent-Skills SKILL.md — a directory named for the
+  # skill containing a SKILL.md with name + description frontmatter and the
+  # persona as the instruction body. Trae reads skills from ~/.trae/skills/
+  # (user; ~/.trae-cn/skills/ for Trae CN) and <project>/.trae/skills/
+  # (project). Byte-identical to the antigravity/osaurus/dsh skill-md shape.
+  cat > "$outfile" <<HEREDOC
+---
+name: $(yaml_quote "$slug")
+description: $(yaml_quote "$description")
+---
+${body}
+HEREDOC
+}
+
+convert_mcode() {
+  local file="$1"
+  local name description slug outdir outfile body
+
+  name="$(get_field "name" "$file")"
+  description="$(get_field "description" "$file")"
+  slug="agency-$(agent_file_slug "$file")"
+  body="$(get_body "$file")"
+
+  outdir="$OUT_DIR/mcode/$slug"
+  outfile="$outdir/SKILL.md"
+  mkdir -p "$outdir"
+
+  # MiniMax Code skill format: the Agent-Skills SKILL.md — a directory named
+  # for the skill containing a SKILL.md with name + description frontmatter
+  # and the persona as the instruction body. MiniMax Code scans
+  # ${MINIMAX_DATA_DIR:-~/.minimax}/skills/ (user) and <project>/.minimax/skills/
+  # (project). Byte-identical to the antigravity/osaurus/dsh skill-md shape.
   cat > "$outfile" <<HEREDOC
 ---
 name: $(yaml_quote "$slug")
@@ -846,6 +902,8 @@ run_conversions() {
         osaurus)     convert_osaurus     "$file" ;;
         codewhale)   convert_codewhale   "$file" ;;
         dsh)         convert_dsh         "$file" ;;
+        trae)        convert_trae        "$file" ;;
+        mcode)       convert_mcode       "$file" ;;
         vibe)        convert_vibe        "$file" ;;
         aider)       accumulate_aider    "$file" ;;
         windsurf)    accumulate_windsurf "$file" ;;
@@ -877,7 +935,7 @@ main() {
     esac
   done
 
-  local valid_tools=("antigravity" "gemini-cli" "opencode" "cursor" "aider" "windsurf" "openclaw" "qwen" "zcode" "qwenpaw" "kimi" "codex" "codewhale" "osaurus" "hermes" "vibe" "dsh" "all")
+  local valid_tools=("antigravity" "gemini-cli" "opencode" "cursor" "aider" "windsurf" "openclaw" "qwen" "zcode" "qwenpaw" "kimi" "codex" "codewhale" "osaurus" "hermes" "vibe" "dsh" "trae" "mcode" "all")
   local valid=false
   for t in "${valid_tools[@]}"; do [[ "$t" == "$tool" ]] && valid=true && break; done
   if ! $valid; then
@@ -898,7 +956,7 @@ main() {
 
   local tools_to_run=()
   if [[ "$tool" == "all" ]]; then
-    tools_to_run=("antigravity" "gemini-cli" "opencode" "cursor" "aider" "windsurf" "openclaw" "qwen" "zcode" "qwenpaw" "kimi" "codex" "codewhale" "osaurus" "hermes" "vibe" "dsh")
+    tools_to_run=("antigravity" "gemini-cli" "opencode" "cursor" "aider" "windsurf" "openclaw" "qwen" "zcode" "qwenpaw" "kimi" "codex" "codewhale" "osaurus" "hermes" "vibe" "dsh" "trae" "mcode")
   else
     tools_to_run=("$tool")
   fi
@@ -909,7 +967,7 @@ main() {
 
   if $use_parallel && [[ "$tool" == "all" ]]; then
     # Tools that write to separate dirs can run in parallel; buffer output so each tool's output stays together
-    local parallel_tools=(antigravity gemini-cli opencode cursor openclaw qwen zcode qwenpaw kimi codex codewhale osaurus hermes vibe dsh)
+    local parallel_tools=(antigravity gemini-cli opencode cursor openclaw qwen zcode qwenpaw kimi codex codewhale osaurus hermes vibe dsh trae mcode)
     local parallel_out_dir
     parallel_out_dir="$(mktemp -d "${TMPDIR:-/tmp}/agency-convert-parallel.XXXXXX")"
     PARALLEL_OUT_DIR="$parallel_out_dir"
@@ -930,7 +988,7 @@ main() {
       error "Parallel conversion failed (xargs exit $parallel_status); see tool output above."
       return "$parallel_status"
     fi
-    local idx=15
+    local idx=$(( ${#parallel_tools[@]} + 1 ))
     for t in aider windsurf; do
       progress_bar "$idx" "$n_tools"
       printf "\n"

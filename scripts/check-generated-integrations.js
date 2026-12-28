@@ -240,6 +240,24 @@ checkExactSet(
 );
 checkRequiredFiles('dsh', dshDirs, ['SKILL.md']);
 
+const traeDirs = expectedDirs('integrations/trae', agencySlugs);
+checkExactSet(
+  'trae',
+  directEntries('integrations/trae', (entry) => entry.isDirectory() && entry.name.startsWith('agency-')),
+  traeDirs,
+  'integrations/trae/agency-*',
+);
+checkRequiredFiles('trae', traeDirs, ['SKILL.md']);
+
+const mcodeDirs = expectedDirs('integrations/mcode', agencySlugs);
+checkExactSet(
+  'mcode',
+  directEntries('integrations/mcode', (entry) => entry.isDirectory() && entry.name.startsWith('agency-')),
+  mcodeDirs,
+  'integrations/mcode/agency-*',
+);
+checkRequiredFiles('mcode', mcodeDirs, ['SKILL.md']);
+
 checkExactSet(
   'vibe agents',
   directEntries('integrations/vibe/agents', (entry) => entry.isFile() && entry.name.endsWith('.toml')),

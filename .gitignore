@@ -28,3 +28,5 @@ integrations/vibe/agents/
 integrations/vibe/prompts/
 integrations/windsurf/.windsurfrules
 integrations/zcode/agents/
+integrations/trae/agency-*/
+integrations/mcode/agency-*/

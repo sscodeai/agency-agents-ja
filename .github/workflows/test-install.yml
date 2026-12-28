@@ -28,4 +28,10 @@ jobs:
         run: for f in scripts/*.sh; do bash -n "$f"; done
 
       - name: Run installer tests
-        run: bash scripts/test-install.sh
+        run: |
+          chmod +x scripts/test-install.sh scripts/install.sh
+          bash scripts/test-install.sh
+          bash scripts/test-install-openclaw-registration.sh
+          bash scripts/test-install-link-ownership.sh
+          bash scripts/test-install-preserve-user-files.sh
+          bash scripts/test-install-parallel-logs.sh

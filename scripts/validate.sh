@@ -206,6 +206,18 @@ if ! bash scripts/test-install-all-path-collision.sh; then
   errors=$((errors + 1))
 fi
 
+if ! bash scripts/test-install-openclaw-registration.sh; then
+  errors=$((errors + 1))
+fi
+
+if ! bash scripts/test-install-link-ownership.sh; then
+  errors=$((errors + 1))
+fi
+
+if ! bash scripts/test-install-preserve-user-files.sh; then
+  errors=$((errors + 1))
+fi
+
 if ! bash scripts/check-runbooks.sh; then
   errors=$((errors + 1))
 fi

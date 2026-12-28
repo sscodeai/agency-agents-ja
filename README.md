@@ -27,7 +27,7 @@ A library of AI specialist agents and workflows for Japanese IT delivery: SIer (
 | Upstream skeleton backlog | <!-- AUTOGEN:SKELETON -->0<!-- /AUTOGEN:SKELETON --> |
 | Workflows (`workflows/`) | <!-- AUTOGEN:WORKFLOWS -->29<!-- /AUTOGEN:WORKFLOWS --> |
 | Categories | <!-- AUTOGEN:CATEGORIES -->22<!-- /AUTOGEN:CATEGORIES --> |
-| Supported tools (`tools.json`) | <!-- AUTOGEN:TOOLS -->19<!-- /AUTOGEN:TOOLS --> |
+| Supported tools (`tools.json`) | <!-- AUTOGEN:TOOLS -->21<!-- /AUTOGEN:TOOLS --> |
 | Upstream baseline | `msitarzewski/agency-agents@589a1bb` as of 2026-12-28 |
 
 > **<!-- AUTOGEN:TOTAL -->413<!-- /AUTOGEN:TOTAL --> ready-to-use AI specialist agents** for Japanese IT delivery — engineering, GIS, healthcare, design, marketing, product, game development, security, finance, legal, support, and more. This is not a generic prompt dump: each agent has a role, operating rules, workflow assumptions, and concrete deliverables tuned for Japanese teams.
@@ -62,9 +62,11 @@ npx agency-agents-ja install --tool claude-code
 ./scripts/install.sh --tool hermes
 ./scripts/install.sh --tool vibe
 ./scripts/install.sh --tool dsh
+./scripts/install.sh --tool trae
+./scripts/install.sh --tool mcode
 ```
 
-Supported tools are Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Kimi Code, Qwen Code, ZCode, QwenPaw, Codex, CodeWhale, Osaurus, Hermes, Mistral Vibe, and DeepSeek Harness. Some tools need generated integration files first:
+Supported tools are Claude Code, GitHub Copilot, Antigravity, Gemini CLI, OpenCode, OpenClaw, Cursor, Aider, Windsurf, Kimi Code, Qwen Code, ZCode, QwenPaw, Codex, CodeWhale, Osaurus, Hermes, Mistral Vibe, DeepSeek Harness, Trae, and MiniMax Code. Some tools need generated integration files first:
 
 ```bash
 ./scripts/convert.sh
@@ -74,7 +76,7 @@ Tool notes:
 - **Claude Code / GitHub Copilot**: copy native `.md` agent files directly.
 - **Cursor / OpenCode / Aider / Windsurf / Qwen Code**: project-scoped installs. Run the installer from the target project directory.
 - **Aider**: installs a compact `CONVENTIONS.md` roster index. Load one agent's full instructions with `/read-only <path shown in the index>` when needed.
-- **Antigravity / Gemini CLI / OpenClaw / Kimi Code / ZCode / QwenPaw / Codex / CodeWhale / Osaurus / Hermes / Mistral Vibe / DeepSeek Harness**: require generated files under `integrations/`; run `./scripts/convert.sh` before installing.
+- **Antigravity / Gemini CLI / OpenClaw / Kimi Code / ZCode / QwenPaw / Codex / CodeWhale / Osaurus / Hermes / Mistral Vibe / DeepSeek Harness / Trae / MiniMax Code**: require generated files under `integrations/`; run `./scripts/convert.sh` before installing.
 - **Hermes**: installs one lazy-router plugin (`agency-agents-router`) instead of preloading the full roster.
 - **OpenClaw**: recommended when you want multi-agent workspaces with explicit identity, capability, and summary files.
 - **Qwen Code**: after install, run `/agents manage` or restart the session so new subagents are picked up. Requires Qwen Code 0.25.1 or later — earlier releases can't launch agents whose code examples contain `${…}` placeholders.
@@ -222,7 +224,7 @@ MIT
 
 | AI agent | 上流由来 adapted | 日本市場 original | 対応 tool | Category | Workflow |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| **<!-- AUTOGEN:TOTAL -->413<!-- /AUTOGEN:TOTAL -->** | **<!-- AUTOGEN:UPSTREAM -->284<!-- /AUTOGEN:UPSTREAM -->** | **<!-- AUTOGEN:JAPAN -->129<!-- /AUTOGEN:JAPAN -->** | **<!-- AUTOGEN:TOOLS -->19<!-- /AUTOGEN:TOOLS -->** | **<!-- AUTOGEN:CATEGORIES -->22<!-- /AUTOGEN:CATEGORIES -->** | **<!-- AUTOGEN:WORKFLOWS -->29<!-- /AUTOGEN:WORKFLOWS -->** |
+| **<!-- AUTOGEN:TOTAL -->413<!-- /AUTOGEN:TOTAL -->** | **<!-- AUTOGEN:UPSTREAM -->284<!-- /AUTOGEN:UPSTREAM -->** | **<!-- AUTOGEN:JAPAN -->129<!-- /AUTOGEN:JAPAN -->** | **<!-- AUTOGEN:TOOLS -->21<!-- /AUTOGEN:TOOLS -->** | **<!-- AUTOGEN:CATEGORIES -->22<!-- /AUTOGEN:CATEGORIES -->** | **<!-- AUTOGEN:WORKFLOWS -->29<!-- /AUTOGEN:WORKFLOWS -->** |
 
 ## これは何か
 
@@ -271,6 +273,8 @@ npx agency-agents-ja install --tool claude-code
 ./scripts/install.sh --tool hermes
 ./scripts/install.sh --tool vibe
 ./scripts/install.sh --tool dsh
+./scripts/install.sh --tool trae
+./scripts/install.sh --tool mcode
 ```
 
 対応 tool:
@@ -296,6 +300,8 @@ npx agency-agents-ja install --tool claude-code
 | Hermes | lazy-router plugin | `convert.sh` 後に install |
 | Mistral Vibe | `.toml` agents + prompt files | `convert.sh` 後に install |
 | DeepSeek Harness | `.dsh/skills/` SKILL.md directories | `convert.sh` 後に install |
+| Trae | `.trae/skills/` SKILL.md directories | `convert.sh` 後に install |
+| MiniMax Code | `.minimax/skills/` SKILL.md directories | `convert.sh` 後に install |
 
 変換 file が必要な tool では先に実行します:
 
@@ -308,7 +314,7 @@ npx agency-agents-ja install --tool claude-code
 - **Claude Code / GitHub Copilot**: native `.md` agent を直接 copy します。
 - **Cursor / OpenCode / Aider / Windsurf / Qwen Code**: project-scoped です。導入したい project directory で install script を実行してください。
 - **Aider**: `CONVENTIONS.md` は全 agent 本文ではなく compact な roster index です。必要な agent の全文は index に出る path を `/read-only <path>` で読み込んでください。
-- **Antigravity / Gemini CLI / OpenClaw / Kimi Code / ZCode / QwenPaw / Codex / CodeWhale / Osaurus / Hermes / Mistral Vibe / DeepSeek Harness**: `integrations/` 配下の変換済み file が必要です。先に `./scripts/convert.sh` を実行してください。
+- **Antigravity / Gemini CLI / OpenClaw / Kimi Code / ZCode / QwenPaw / Codex / CodeWhale / Osaurus / Hermes / Mistral Vibe / DeepSeek Harness / Trae / MiniMax Code**: `integrations/` 配下の変換済み file が必要です。先に `./scripts/convert.sh` を実行してください。
 - **Hermes**: 全 agent を事前に skill として読み込ませず、`agency-agents-router` plugin から必要な specialist だけを lazy load します。
 - **OpenClaw**: identity、業務能力、概要を分けた multi-agent workspace として使いたい場合に向いています。
 - **Qwen Code**: install 後に `/agents manage` を実行するか session を再起動すると、新しい subagent を認識しやすくなります。Qwen Code 0.25.1 以降が必要です（それ以前は code 例に `${…}` を含む agent を起動できません）。
@@ -335,6 +341,8 @@ install 先を標準 path から変えたい場合は、次の環境変数で上
 | Hermes | `HERMES_PLUGIN_DIR` | `~/.hermes/plugins/agency-agents-router` |
 | Mistral Vibe | `VIBE_HOME` | `~/.vibe` |
 | DeepSeek Harness | `DSH_HOME`, `DSH_SKILLS_DIR` | `~/.dsh/skills` |
+| Trae | `TRAE_SKILLS_DIR` | `~/.trae/skills`（`~/.trae-cn` のみある場合は `~/.trae-cn/skills`） |
+| MiniMax Code | `MINIMAX_DATA_DIR`, `MAVIS_DATA_DIR` | `~/.minimax/skills` |
 
 ### OpenClaw で使う
 

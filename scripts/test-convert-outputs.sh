@@ -224,6 +224,18 @@ checkGeneratedFrontmatter(
   (file) => path.basename(path.dirname(file)).replace(/^agency-/, ''),
 );
 
+checkGeneratedFrontmatter(
+  'trae',
+  directDirs(path.join(out, 'trae')).map((dir) => path.join(out, 'trae', dir, 'SKILL.md')),
+  (file) => path.basename(path.dirname(file)).replace(/^agency-/, ''),
+);
+
+checkGeneratedFrontmatter(
+  'mcode',
+  directDirs(path.join(out, 'mcode')).map((dir) => path.join(out, 'mcode', dir, 'SKILL.md')),
+  (file) => path.basename(path.dirname(file)).replace(/^agency-/, ''),
+);
+
 checkCount('openclaw', directDirs(path.join(out, 'openclaw')).length);
 
 // Split integrity: a source fenced block must survive whole in one output file.
@@ -399,11 +411,13 @@ const tools = [
   'gemini-cli',
   'hermes',
   'kimi',
+  'mcode',
   'opencode',
   'openclaw',
   'osaurus',
   'qwen',
   'qwenpaw',
+  'trae',
   'vibe',
   'windsurf',
   'zcode',
