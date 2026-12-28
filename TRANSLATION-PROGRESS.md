@@ -2,12 +2,12 @@
 
 This file is generated from agent frontmatter. Do not edit it manually.
 
-Total agents: 412
+Total agents: 413
 Japan-original agents: 129
-Upstream-aligned agents: 283
+Upstream-aligned agents: 284
 Skeleton: 0
 Translated: 0
-Adapted: 283
+Adapted: 284
 
 ## By Category
 
@@ -15,7 +15,7 @@ Adapted: 283
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Academic | 6 | 0 | 0 | 6 | 1 |
 | Company | 0 | 0 | 0 | 0 | 7 |
-| Engineering | 66 | 0 | 0 | 66 | 30 |
+| Engineering | 67 | 0 | 0 | 67 | 30 |
 | Project Management | 7 | 0 | 0 | 7 | 7 |
 | Testing | 9 | 0 | 0 | 9 | 7 |
 | Product | 6 | 0 | 0 | 6 | 2 |

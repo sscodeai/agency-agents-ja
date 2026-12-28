@@ -2,12 +2,12 @@
 
 This file is generated from agent frontmatter. Do not edit it manually.
 
-Baseline: `msitarzewski/agency-agents@dca2ec4` as of 2026-12-04 (declared in README.md).
+Baseline: `msitarzewski/agency-agents@589a1bb` as of 2026-12-28 (declared in README.md).
 
-Total local agents: 412
+Total local agents: 413
 Japan-original agents: 129
-Upstream-aligned agents: 283
-Unique upstream paths: 283
+Upstream-aligned agents: 284
+Unique upstream paths: 284
 Missing upstream_path: 0
 Invalid translation_status: 0
 Duplicate upstream_path groups: 0

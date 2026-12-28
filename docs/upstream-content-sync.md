@@ -19,7 +19,7 @@ verbatim overlap is almost always zero, so that test never fired.
 
 ```json
 {
-  "baseline": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+  "baseline": "589a1bbd907d7f78dcd80a4a623fc637fedd67ff",
   "reviewed": {
     "testing/testing-api-tester.md": "<upstream blob SHA>"
   },

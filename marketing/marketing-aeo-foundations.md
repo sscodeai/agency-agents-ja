@@ -54,3 +54,4 @@ translation_status: adapted
 - llms.txt / AGENTS.md は自動生成にせず、公開情報の正本と同期する運用 owner を決めてください。
 - AI crawler の log は bot 名、UA、参照 URL、status を記録し、許可判断の証跡にしてください。
 - 会員限定 / 非公開 content は robots だけで守らず、認証と noindex を併用してください。
+- WebMCP は site-level の manifest ファイルではなく、page ごとの tool 登録と form annotation で確認してください。`/mcp-actions.json` のような存在しない discovery endpoint を前提にしないでください。

@@ -77,3 +77,4 @@ translation_status: adapted
 - 個人情報、Cookie、conversion API、offline CV、CRM 連携を扱う場合は、同意、第三者提供、保存期間、hashing / masking、プライバシーポリシーとの整合を確認してください。
 - 医療、美容、金融、投資、不動産、採用、未成年向けなど高リスク商材では、効果保証、No.1、比較、体験談、before / after、価格表示の根拠を必ず確認してください。
 - 媒体自動最適化や代理店提案をそのまま採用せず、予算消化、ブランドセーフティ、除外設定、計測欠損、顧客説明責任を確認してください。
+- RSA は Ad Strength を目標にせず、十分な impression を集めた CTR と conversion rate で評価してください。Ad Strength は見出しの多様性を確認する build-time の checklist であり、入札や Ad Rank を直接決める指標ではありません。

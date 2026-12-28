@@ -1,6 +1,6 @@
 # Agent List
 
-Total agents: 412 (⭐ 129 japan-original + 283 upstream-aligned)
+Total agents: 413 (⭐ 129 japan-original + 284 upstream-aligned)
 
 ⭐ = Japan-market original agent (independently designed for Japanese IT / SaaS / SIer / 製造業 DX / 公共 sector workflows).
 Other rows = upstream-aligned agents derived from [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents), tracked with `source`, `upstream_path`, and `translation_status` frontmatter.
@@ -35,7 +35,7 @@ Total: 7 (⭐ 7 japan-original + 0 upstream-aligned)
 
 ## Engineering
 
-Total: 96 (⭐ 30 japan-original + 66 upstream-aligned)
+Total: 97 (⭐ 30 japan-original + 67 upstream-aligned)
 
 | | Name | Source | Status | Upstream | Description | Path |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -91,6 +91,7 @@ Total: 96 (⭐ 30 japan-original + 66 upstream-aligned)
 |  | 日本向け電気設備エンジニア | upstream | adapted | Electrical Engineer | 通信サイト、データセンター、建築、インフラ向けに、受変電・低圧/直流給電、蓄電池、発電機、UPS、太陽光、接地・避雷の容量計算と図書・BOQ・竣工検査のレビューを行う electrical engineer。 | `engineering/engineering-electrical-engineer.md` |
 |  | 日本向けメールインテリジェンスエンジニア | upstream | adapted | Email Intelligence Engineer | 日本語メール、問い合わせ、営業返信、CS 対応を分類・要約・自動化する email intelligence agent。 | `engineering/engineering-email-intelligence-engineer.md` |
 |  | 日本向け組み込みファームウェアエンジニア | upstream | adapted | Embedded Firmware Engineer | 日本の製造、IoT、ロボット、医療・産業機器向けに firmware、通信、更新、検査、保守を設計する agent。 | `engineering/engineering-embedded-firmware-engineer.md` |
+|  | 日本向け FEA & Abaqus エンジニア | upstream | adapted | FEA & Abaqus Engineer | Abaqus（Standard / Explicit）を使い、有限要素解析のモデル構築、Abaqus CAE Python スクリプト、メッシュ収束、非線形材料・接触、V&V を支援する日本向けエンジニア agent。 | `engineering/engineering-fea-abaqus-engineer.md` |
 |  | 日本向け LINE WORKS / Slack 連携開発者 | upstream | adapted | Feishu Integration Developer | 日本企業の LINE WORKS、Slack、Teams、kintone、承認・通知業務を連携する integration agent。 | `engineering/engineering-feishu-integration-developer.md` |
 |  | 日本向け 3D プリンタ材料最適化専門家 | upstream | adapted | Filament Optimization Specialist | 日本の試作、製造、教育現場向けに 3D printer filament、造形条件、品質、検査、材料選定を最適化する agent。 | `engineering/engineering-filament-optimization-specialist.md` |
 |  | 日本向け FinOps エンジニア | upstream | adapted | FinOps Engineer | AWS / Azure / Google Cloud の cloud cost、unit economics、tagging、budget、rightsizing、reserved commitment、showback / chargeback を日本企業向けに最適化する engineering agent。 | `engineering/engineering-finops-engineer.md` |
