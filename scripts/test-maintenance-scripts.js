@@ -627,4 +627,21 @@ try {
   throw error;
 }
 
+const chineseFixture = mkdtempSync(join(tmpdir(), 'agency-no-chinese-'));
+try {
+  mkdirSync(join(chineseFixture, 'engineering'), { recursive: true });
+  writeFileSync(join(chineseFixture, 'engineering', 'ok.md'), '# テスト\n\n日本語と English only.\n', 'utf8');
+
+  expectPass('no-Chinese check accepts Japanese and English text', () => {
+    run('node', [join(root, 'scripts/check-no-chinese.js'), '--root', chineseFixture]);
+  });
+
+  writeFileSync(join(chineseFixture, 'engineering', 'bad.md'), 'This line has \u8fd9\u4e2a Simplified Chinese form.\n', 'utf8');
+  expectFail('no-Chinese check rejects Simplified Chinese characters', () => {
+    run('node', [join(root, 'scripts/check-no-chinese.js'), '--root', chineseFixture]);
+  }, 'Simplified Chinese characters found');
+} finally {
+  rmSync(chineseFixture, { recursive: true, force: true });
+}
+
 console.log('Maintenance script tests passed.');

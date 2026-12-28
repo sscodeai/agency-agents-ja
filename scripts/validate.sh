@@ -126,6 +126,10 @@ if ! node scripts/check-evals.js; then
   errors=$((errors + 1))
 fi
 
+if ! node scripts/check-no-chinese.js; then
+  errors=$((errors + 1))
+fi
+
 if ! node scripts/check-readme-references.js; then
   errors=$((errors + 1))
 fi

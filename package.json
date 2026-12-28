@@ -50,6 +50,7 @@
     "report:adapted-depth": "node scripts/check-adapted-quality.js --report",
     "write:adapted-depth-backlog": "node scripts/check-adapted-quality.js --write-backlog",
     "check:evals": "node scripts/check-evals.js",
+    "check:no-chinese": "node scripts/check-no-chinese.js",
     "check:readme-references": "node scripts/check-readme-references.js",
     "check:agent-counts": "node scripts/check-agent-counts.js",
     "check:duplicate-names": "node scripts/check-duplicate-names.js",
