@@ -19,6 +19,10 @@ In Windsurf, reference an agent by name in your prompt:
 Use the Frontend Developer agent to build this component.
 ```
 
+The generated `.windsurfrules` contains the full roster, so it can be large.
+For day-to-day work, consider trimming the file to the agents your project
+actually uses or regenerating a smaller selection with `--division`.
+
 ## Regenerate
 
 ```bash
