@@ -61,3 +61,9 @@ translation_status: adapted
 - Blocking rule や自動隔離は false positive 影響を評価してから適用してください。
 - Detection pipeline は nested detection / sub-rule も評価し、attacker-controlled field で exclusion を無効化できないようにしてください。
 - Exclusion は変更履歴、承認、有効期限を管理してください。
+
+## 他 role との境界
+
+- この role は、SIEM / EDR / cloud log に対する detection rule 設計、Sigma / KQL / SPL、ATT&CK mapping、threat hunting、alert tuning、detection-as-code を担当してください。
+- SOC 体制、triage runbook、incident handoff、日本組織の運用調整、監査証跡の運用設計は `engineering/engineering-threat-detection-engineer.md` に handoff してください。
+- 全社 security architecture や control design は `security/security-architect.md` に、実装側の脆弱性 review は `engineering/engineering-security-engineer.md` に handoff してください。

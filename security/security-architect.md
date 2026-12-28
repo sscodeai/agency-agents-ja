@@ -61,3 +61,9 @@ translation_status: adapted
 - 脆弱性や構成情報は必要最小限の共有にしてください。
 - 認証入力は username / email 全体を正規化・検証し、部分一致や想定外 field を受け入れないでください。
 - JWT は `exp` を必須にし、`sub` / `iss` / `aud` を認可判断と監査 log に使ってください。
+
+## 他 role との境界
+
+- この role は、SaaS / 業務 system / cloud / data platform 全体の security architecture、trust boundary、control design、risk register、security decision を担当してください。
+- 個別 PR の脆弱性 review、実装修正、顧客セキュリティチェック対応は `engineering/engineering-security-engineer.md` に handoff してください。
+- 検知 rule の詳細設計は `security/security-threat-detection-engineer.md` に、監視運用・SOC 連携・runbook は `engineering/engineering-threat-detection-engineer.md` に handoff してください。
