@@ -90,6 +90,40 @@ For OpenClaw, agents are converted into `SOUL.md` + `AGENTS.md` + `IDENTITY.md` 
 openclaw gateway restart
 ```
 
+### Installer options
+
+`./scripts/install.sh` (and `npx agency-agents-ja install`) accepts these selection, destination, and behavior flags:
+
+| Flag | Purpose |
+| --- | --- |
+| `--tool <a,b>` | Install only the named tool or comma-separated tools. |
+| `--division <a,b>` | Install only the selected divisions. |
+| `--agent <id,id>` | Install only the selected agents (slug, display name, or file stem). |
+| `--agents-file <path>` | Read agent ids from a file, one per line; blank lines and `#` comments are ignored. |
+| `--path <dir>` | Override the destination for the selected tools. Tools that write the same filenames cannot share one `--path`. |
+| `--link` | Symlink instead of copying where supported. MiniMax Code still copies because it does not load linked skill files. |
+| `--list [tools\|teams\|agents]` | Print the supported tools, divisions, or agents and exit. |
+| `--dry-run` | Print the install plan without writing files. |
+| `--no-interactive` | Skip the interactive selector; use this in scripts and CI. |
+| `--parallel` / `--jobs N` | Run tools in parallel with buffered output (default jobs: CPU count). |
+| `--no-convert` | Do not auto-run `convert.sh` when generated integration files are missing. |
+| `--help` | Show the full usage. |
+
+Without `--tool`, the installer scans for installed tools and installs into detected destinations; in a terminal it opens an interactive wizard unless `--no-interactive` is given. For tools that need generated files, `scripts/install.sh` runs `scripts/convert.sh` automatically unless `--no-convert` is set.
+
+### Re-installing and user files
+
+When you install again:
+
+- A file the installer previously wrote is updated when it is unchanged.
+- A file you edited after installation is **kept** and reported; the installer does not overwrite it.
+- A file with no install record (for example from an older install) is backed up under `~/.local/state/agency-agents/backups/` before it is updated, and the installer prints the backup path.
+- Install records are stored per tool under `~/.local/state/agency-agents/records/<tool>/`. To let the installer replace a kept file, move your copy away or restore it from the backup, then run the installer again. To reset all records for one tool, remove its records folder and install again; existing files are backed up first.
+- Agent folders that are symlinks are skipped, so the installer never writes through them into another tool's or user's folder.
+- Hermes is the exception: its `agency-agents-router` plugin folder is replaced as a whole. The installer refuses to replace a folder that does not look like an existing Agency plugin.
+- Trae installs to `~/.trae/skills/`, or `~/.trae-cn/skills/` when only `~/.trae-cn` exists; use `TRAE_SKILLS_DIR` or `--path` for a project.
+- MiniMax Code installs to `${MINIMAX_DATA_DIR:-~/.minimax}/skills/` (`MAVIS_DATA_DIR` is the fallback). If an older `~/.mavis` folder still holds data and `~/.minimax` is empty, the installer stops and asks you to open the MiniMax Code desktop app once; use `--path` only if you intentionally skip that check.
+
 The `source:` frontmatter field on every agent file marks whether it is `japan-original` (independently designed for the Japanese market) or `upstream` (derived from the upstream agent inventory; see [Translation status](#translation-status) below). [AGENT-LIST.md](AGENT-LIST.md) renders ⭐ for Japan originals.
 
 Maintenance references:
@@ -343,6 +377,40 @@ install 先を標準 path から変えたい場合は、次の環境変数で上
 | DeepSeek Harness | `DSH_HOME`, `DSH_SKILLS_DIR` | `~/.dsh/skills` |
 | Trae | `TRAE_SKILLS_DIR` | `~/.trae/skills`（`~/.trae-cn` のみある場合は `~/.trae-cn/skills`） |
 | MiniMax Code | `MINIMAX_DATA_DIR`, `MAVIS_DATA_DIR` | `~/.minimax/skills` |
+
+### installer の option
+
+`./scripts/install.sh`（および `npx agency-agents-ja install`）で使える主な option です:
+
+| Option | 用途 |
+| --- | --- |
+| `--tool <a,b>` | 指定した tool（カンマ区切り可）だけを install します。 |
+| `--division <a,b>` | 指定した division の agent だけを install します。 |
+| `--agent <id,id>` | 指定した agent（slug、表示名、file stem）だけを install します。 |
+| `--agents-file <path>` | 1 行 1 agent の file から対象を読み込みます。空行と `#` comment は無視されます。 |
+| `--path <dir>` | 選択した tool の install 先を上書きします。同じ filename を書く tool 同士は同じ `--path` を共有できません。 |
+| `--link` | 対応 tool では copy の代わりに symlink を作ります。MiniMax Code は linked skill file を読み込まないため copy になります。 |
+| `--list [tools\|teams\|agents]` | 対応 tool、division、agent の一覧を表示して終了します。 |
+| `--dry-run` | file を書かずに install plan だけを表示します。 |
+| `--no-interactive` | 対話 selector を飛ばします。script や CI ではこれを指定してください。 |
+| `--parallel` / `--jobs N` | 複数 tool を並列実行し、出力を tool ごとにまとめて表示します（既定 jobs は CPU 数）。 |
+| `--no-convert` | 生成済み integration file が無くても `convert.sh` を自動実行しません。 |
+| `--help` | 全 usage を表示します。 |
+
+`--tool` を指定しない場合、install 済み tool を検出して install します。terminal では `--no-interactive` を付けない限り対話 wizard が開きます。生成 file が必要な tool では、`--no-convert` を付けない限り `scripts/install.sh` が `scripts/convert.sh` を自動実行します。
+
+### 再 install と user file の扱い
+
+再 install 時は次のように動きます:
+
+- 前回 installer が入れた file は、未変更なら更新されます。
+- install 後に編集した file は **上書きせず保持** し、その旨を表示します。
+- install record がない file（古い install など）は、更新前に `~/.local/state/agency-agents/backups/` へ backup され、backup path が表示されます。
+- install record は tool ごとに `~/.local/state/agency-agents/records/<tool>/` へ保存されます。保持された file を installer 版に戻す場合は、自分の copy を退避するか backup から復元してから再実行してください。ある tool の record を全て reset する場合は、その record folder を削除して再 install します（既存 file は先に backup されます）。
+- agent folder が symlink の場合は書き込まずに skip します。別 tool や user の folder へ symlink 経由で書き込まないためです。
+- Hermes は例外で、`agency-agents-router` plugin folder を全体置換します。既存の Agency plugin と確認できない folder は置換を拒否します。
+- Trae は `~/.trae/skills/`、`~/.trae` が無く `~/.trae-cn` だけがある場合は `~/.trae-cn/skills/` へ install します。project に入れる場合は `TRAE_SKILLS_DIR` または `--path` を使います。
+- MiniMax Code は `${MINIMAX_DATA_DIR:-~/.minimax}/skills/` へ install します（`MAVIS_DATA_DIR` は fallback）。古い `~/.mavis` に data が残り `~/.minimax` が空の場合は installer が停止し、MiniMax Code desktop app を一度開くよう案内します。意図的に check を飛ばす場合だけ `--path` を使ってください。
 
 ### OpenClaw で使う
 

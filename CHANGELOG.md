@@ -4,6 +4,7 @@ All notable changes to `agency-agents-ja` are recorded here.
 
 ## Unreleased
 
+- Documented the installer options and re-install behavior in `README.md` (English and Japanese): selection and destination flags (`--tool`, `--division`, `--agent`, `--agents-file`, `--path`), `--link`, `--list`, `--dry-run`, `--no-interactive`, `--parallel` / `--jobs`, `--no-convert`, plus how records, backups, symlinked agent folders, Hermes plugin replacement, Trae, and MiniMax Code are handled on re-install.
 - Updated `scripts/check-divisions.sh` to accept the upstream-style `AGENT_DIRS=("${ALL_DIVISIONS[@]}" strategy)` in `scripts/install.sh`, which derives divisions from `divisions.json` instead of duplicating the list.
 - Added `scripts/check-no-chinese.js` and wired it into `scripts/validate.sh` and `npm run check:no-chinese`: repository text now rejects Simplified Chinese forms that are not standard Japanese, while `scripts/validate.sh` stays allowlisted for its intentional forbidden-platform patterns. Maintenance tests cover pass and fail fixtures.
 - Added role-boundary notes between the Japan-original Security Engineer / Threat Detection Engineer and the upstream-aligned Security Architect / Threat Detection Engineer, so implementation review, architecture and control design, detection engineering, and SOC/CSIRT operations hand off explicitly instead of duplicating each other.
