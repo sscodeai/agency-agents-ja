@@ -5,14 +5,16 @@
 # divisions.json (repo root) is canonical. This script fails if it disagrees with:
 #   1. The actual top-level source agent directories tracked by git
 #   2. AGENT_DIRS in scripts/convert.sh
-#   3. AGENT_DIRS in scripts/install.sh
+#   3. AGENT_DIRS in scripts/install.sh (derived from divisions.json via
+#      ALL_DIVISIONS; a hardcoded list is also accepted)
 #   4. AGENT_DIRS in scripts/lint-agents.sh
 #   5. AGENT_DIRS in scripts/validate.sh
 #   6. The path filters in .github/workflows/lint-agents.yml
 #   7. Every divisions.json entry has at least one frontmatter agent file
 #
 # Add a division by creating its directory, adding it to divisions.json, and
-# updating AGENT_DIRS in the scripts listed above. Framework and generated
+# updating AGENT_DIRS in convert.sh, lint-agents.sh, and validate.sh; install.sh
+# derives its list from divisions.json automatically. Framework and generated
 # directories such as strategy/ and integrations/ are intentionally excluded:
 # they contain playbooks, runbooks, or converted tool output rather than source
 # agent files.

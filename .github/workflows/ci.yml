@@ -34,6 +34,9 @@ jobs:
       - name: Validate generated integrations
         run: npm run check:generated-integrations
 
+      - name: Verify publish package
+        run: npm run check:package
+
       - name: Check agent count
         run: |
           TOTAL=$(find academic company engineering project-management testing product marketing paid-media finance game-development gis healthcare hr design legal sales security spatial-computing support supply-chain research specialized -name '*.md' -type f | wc -l | tr -d ' ')
